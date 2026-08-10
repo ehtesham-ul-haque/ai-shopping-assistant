@@ -20,10 +20,14 @@ out/
 
 # Data & uploads
 data/uploads/
+**/data/uploads/
 data/images/*
 !data/images/.gitkeep
 *.db
 *.sqlite3
+
+# Raw source photos — the copy actually served lives in frontend/public/images/
+/images/
 
 # Docker volumes
 pgdata/

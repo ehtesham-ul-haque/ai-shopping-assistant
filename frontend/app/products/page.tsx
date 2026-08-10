@@ -187,11 +187,19 @@ function ProductCard({
 
   return (
     <div
-      className={`${tint} rounded-2xl p-4 flex flex-col gap-2 cursor-pointer transition-transform hover:-translate-y-0.5 ${
+      className={`${tint} rounded-2xl p-4 flex flex-col gap-3 cursor-pointer transition-transform hover:-translate-y-0.5 ${
         selected ? "ring-2 ring-violet-500" : ""
       }`}
       onClick={onToggle}
     >
+      {product.image_url && (
+        <img
+          src={product.image_url}
+          alt={product.name}
+          className="w-full h-40 object-cover rounded-lg"
+        />
+      )}
+
       <div className="flex justify-between items-start gap-2">
         <div>
           <div className="text-xs text-neutral-600 dark:text-white/70">

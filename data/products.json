@@ -8,7 +8,7 @@
     "discount_pct": 0,
     "stock": 23,
     "rating": 3.9,
-    "image_url": "/images/001-laptop.jpg",
+    "image_url": "/images/Lenovo ThinkPad E14 Gen 5.jpg",
     "specs": {
       "cpu": "AMD Ryzen 7 7730U",
       "ram_gb": 16,
@@ -34,7 +34,7 @@
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -89,7 +89,7 @@
     "discount_pct": 0,
     "stock": 18,
     "rating": 4.1,
-    "image_url": "/images/002-laptop.jpg",
+    "image_url": "/images/Apple MacBook Air M3 13-inch.jpg",
     "specs": {
       "cpu": "Apple M3",
       "ram_gb": 8,
@@ -111,11 +111,11 @@
     "faq": [
       {
         "q": "Is this laptop good for programming?",
-        "a": "Yes for web and app development on the MacBook Air M3 13-inch — the Apple M3 handles it well, though heavy virtualization on 8GB RAM will run warm."
+        "a": "Yes for web and app development on the MacBook Air M3 13-inch â€” the Apple M3 handles it well, though heavy virtualization on 8GB RAM will run warm."
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -145,7 +145,7 @@
     "discount_pct": 10,
     "stock": 0,
     "rating": 4.3,
-    "image_url": "/images/003-laptop.jpg",
+    "image_url": "/images/Apple MacBook Pro 14 M3.jpg",
     "specs": {
       "cpu": "Apple M3 Pro",
       "ram_gb": 18,
@@ -171,7 +171,7 @@
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -206,7 +206,7 @@
     "discount_pct": 0,
     "stock": 22,
     "rating": 4.1,
-    "image_url": "/images/004-laptop.jpg",
+    "image_url": "/images/Asus Vivobook 15.jpg",
     "specs": {
       "cpu": "Intel Core i5-1335U",
       "ram_gb": 16,
@@ -232,7 +232,7 @@
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -262,7 +262,7 @@
     "discount_pct": 0,
     "stock": 12,
     "rating": 3.6,
-    "image_url": "/images/005-laptop.jpg",
+    "image_url": "/images/Asus ROG Strix G16.png",
     "specs": {
       "cpu": "Intel Core i7-13650HX",
       "ram_gb": 16,
@@ -284,11 +284,11 @@
     "faq": [
       {
         "q": "Is this laptop good for programming?",
-        "a": "Yes — the ROG Strix G16's Intel Core i7-13650HX and 16GB RAM are strong enough for compiling, containers and even local ML experiments."
+        "a": "Yes â€” the ROG Strix G16's Intel Core i7-13650HX and 16GB RAM are strong enough for compiling, containers and even local ML experiments."
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -323,7 +323,7 @@
     "discount_pct": 0,
     "stock": 17,
     "rating": 3.9,
-    "image_url": "/images/006-laptop.jpg",
+    "image_url": "/images/HP Pavilion 14.jpg",
     "specs": {
       "cpu": "Intel Core i5-1235U",
       "ram_gb": 8,
@@ -349,7 +349,7 @@
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -384,7 +384,7 @@
     "discount_pct": 12,
     "stock": 7,
     "rating": 4.6,
-    "image_url": "/images/007-laptop.jpg",
+    "image_url": "/images/HP Omen 16.jpg",
     "specs": {
       "cpu": "AMD Ryzen 9 7940HS",
       "ram_gb": 32,
@@ -406,11 +406,11 @@
     "faq": [
       {
         "q": "Is this laptop good for programming?",
-        "a": "Yes — the Omen 16's AMD Ryzen 9 7940HS and 32GB RAM are strong enough for compiling, containers and even local ML experiments."
+        "a": "Yes â€” the Omen 16's AMD Ryzen 9 7940HS and 32GB RAM are strong enough for compiling, containers and even local ML experiments."
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -440,7 +440,7 @@
     "discount_pct": 8,
     "stock": 20,
     "rating": 4.7,
-    "image_url": "/images/008-laptop.jpg",
+    "image_url": "/images/Dell Inspiron 15 3520.png",
     "specs": {
       "cpu": "Intel Core i3-1215U",
       "ram_gb": 8,
@@ -452,7 +452,7 @@
       "battery_wh": 41,
       "ports": "USB-C, HDMI, RJ45"
     },
-    "description": "An affordable laptop that covers the basics — browsing, documents and video calls — without excess. The Intel Core i3-1215U handles day-to-day tasks smoothly, paired with 8GB of RAM and a 256GB NVMe SSD for fast boot and load times. The 15.6-inch TN display keeps text and colours sharp for long sessions.",
+    "description": "An affordable laptop that covers the basics â€” browsing, documents and video calls â€” without excess. The Intel Core i3-1215U handles day-to-day tasks smoothly, paired with 8GB of RAM and a 256GB NVMe SSD for fast boot and load times. The 15.6-inch TN display keeps text and colours sharp for long sessions.",
     "features": [
       "8GB RAM for smooth multitasking across browser tabs and apps",
       "256GB NVMe SSD for fast file access and quick boot times",
@@ -466,7 +466,7 @@
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -501,7 +501,7 @@
     "discount_pct": 10,
     "stock": 20,
     "rating": 3.7,
-    "image_url": "/images/009-laptop.jpg",
+    "image_url": "/images/Apple MacBook Air M3 13-inch.jpg",
     "specs": {
       "cpu": "Intel Core i7-1360P",
       "ram_gb": 16,
@@ -523,11 +523,11 @@
     "faq": [
       {
         "q": "Is this laptop good for programming?",
-        "a": "Yes for web and app development on the XPS 13 Plus — the Intel Core i7-1360P handles it well, though heavy virtualization on 16GB RAM will run warm."
+        "a": "Yes for web and app development on the XPS 13 Plus â€” the Intel Core i7-1360P handles it well, though heavy virtualization on 16GB RAM will run warm."
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -557,7 +557,7 @@
     "discount_pct": 5,
     "stock": 20,
     "rating": 4.5,
-    "image_url": "/images/010-laptop.jpg",
+    "image_url": "/images/Acer Aspire 5.jpg",
     "specs": {
       "cpu": "AMD Ryzen 5 7530U",
       "ram_gb": 8,
@@ -569,7 +569,7 @@
       "battery_wh": 50,
       "ports": "USB-C, HDMI, RJ45"
     },
-    "description": "An affordable laptop that covers the basics — browsing, documents and video calls — without excess. The AMD Ryzen 5 7530U handles day-to-day tasks smoothly, paired with 8GB of RAM and a 512GB NVMe SSD for fast boot and load times. The 15.6-inch IPS display keeps text and colours sharp for long sessions.",
+    "description": "An affordable laptop that covers the basics â€” browsing, documents and video calls â€” without excess. The AMD Ryzen 5 7530U handles day-to-day tasks smoothly, paired with 8GB of RAM and a 512GB NVMe SSD for fast boot and load times. The 15.6-inch IPS display keeps text and colours sharp for long sessions.",
     "features": [
       "8GB RAM for smooth multitasking across browser tabs and apps",
       "512GB NVMe SSD for fast file access and quick boot times",
@@ -583,7 +583,7 @@
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -618,7 +618,7 @@
     "discount_pct": 8,
     "stock": 8,
     "rating": 3.6,
-    "image_url": "/images/011-laptop.jpg",
+    "image_url": "/images/Asus ROG Strix G16.png",
     "specs": {
       "cpu": "Intel Core i5-12500H",
       "ram_gb": 16,
@@ -640,11 +640,11 @@
     "faq": [
       {
         "q": "Is this laptop good for programming?",
-        "a": "Yes — the Nitro 5's Intel Core i5-12500H and 16GB RAM are strong enough for compiling, containers and even local ML experiments."
+        "a": "Yes â€” the Nitro 5's Intel Core i5-12500H and 16GB RAM are strong enough for compiling, containers and even local ML experiments."
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -679,7 +679,7 @@
     "discount_pct": 0,
     "stock": 8,
     "rating": 3.7,
-    "image_url": "/images/012-laptop.jpg",
+    "image_url": "/images/Lenovo IdeaPad Slim 3.jpg",
     "specs": {
       "cpu": "Intel Core i5-1335U",
       "ram_gb": 16,
@@ -705,7 +705,7 @@
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -740,7 +740,7 @@
     "discount_pct": 0,
     "stock": 4,
     "rating": 4.2,
-    "image_url": "/images/013-laptop.jpg",
+    "image_url": "/images/Google Pixel 9.jpg",
     "specs": {
       "cpu": "Intel Core i3-1215U",
       "ram_gb": 8,
@@ -752,7 +752,7 @@
       "battery_wh": 42,
       "ports": "USB-C, HDMI, RJ45"
     },
-    "description": "An affordable laptop that covers the basics — browsing, documents and video calls — without excess. The Intel Core i3-1215U handles day-to-day tasks smoothly, paired with 8GB of RAM and a 256GB NVMe SSD for fast boot and load times. The 15.6-inch IPS display keeps text and colours sharp for long sessions.",
+    "description": "An affordable laptop that covers the basics â€” browsing, documents and video calls â€” without excess. The Intel Core i3-1215U handles day-to-day tasks smoothly, paired with 8GB of RAM and a 256GB NVMe SSD for fast boot and load times. The 15.6-inch IPS display keeps text and colours sharp for long sessions.",
     "features": [
       "8GB RAM for smooth multitasking across browser tabs and apps",
       "256GB NVMe SSD for fast file access and quick boot times",
@@ -766,7 +766,7 @@
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -796,7 +796,7 @@
     "discount_pct": 12,
     "stock": 13,
     "rating": 4.3,
-    "image_url": "/images/014-laptop.jpg",
+    "image_url": "/images/Asus Vivobook 15.jpg",
     "specs": {
       "cpu": "Intel Core Ultra 7 155H",
       "ram_gb": 16,
@@ -818,11 +818,11 @@
     "faq": [
       {
         "q": "Is this laptop good for programming?",
-        "a": "Yes for web and app development on the Galaxy Book4 Pro — the Intel Core Ultra 7 155H handles it well, though heavy virtualization on 16GB RAM will run warm."
+        "a": "Yes for web and app development on the Galaxy Book4 Pro â€” the Intel Core Ultra 7 155H handles it well, though heavy virtualization on 16GB RAM will run warm."
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -857,7 +857,7 @@
     "discount_pct": 0,
     "stock": 21,
     "rating": 4.5,
-    "image_url": "/images/015-laptop.jpg",
+    "image_url": "/images/HP Omen 16.jpg",
     "specs": {
       "cpu": "AMD Ryzen 7 7745HX",
       "ram_gb": 16,
@@ -879,11 +879,11 @@
     "faq": [
       {
         "q": "Is this laptop good for programming?",
-        "a": "Yes — the Legion 5 Pro's AMD Ryzen 7 7745HX and 16GB RAM are strong enough for compiling, containers and even local ML experiments."
+        "a": "Yes â€” the Legion 5 Pro's AMD Ryzen 7 7745HX and 16GB RAM are strong enough for compiling, containers and even local ML experiments."
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -918,7 +918,7 @@
     "discount_pct": 8,
     "stock": 5,
     "rating": 4.1,
-    "image_url": "/images/016-laptop.jpg",
+    "image_url": "/images/Lenovo IdeaPad Slim 3.jpg",
     "specs": {
       "cpu": "Intel Core i3-1315U",
       "ram_gb": 8,
@@ -930,7 +930,7 @@
       "battery_wh": 45,
       "ports": "USB-C, USB-A, HDMI"
     },
-    "description": "An affordable laptop that covers the basics — browsing, documents and video calls — without excess. The Intel Core i3-1315U handles day-to-day tasks smoothly, paired with 8GB of RAM and a 256GB NVMe SSD for fast boot and load times. The 15.6-inch IPS display keeps text and colours sharp for long sessions.",
+    "description": "An affordable laptop that covers the basics â€” browsing, documents and video calls â€” without excess. The Intel Core i3-1315U handles day-to-day tasks smoothly, paired with 8GB of RAM and a 256GB NVMe SSD for fast boot and load times. The 15.6-inch IPS display keeps text and colours sharp for long sessions.",
     "features": [
       "8GB RAM for smooth multitasking across browser tabs and apps",
       "256GB NVMe SSD for fast file access and quick boot times",
@@ -944,7 +944,7 @@
       },
       {
         "q": "Can I upgrade the RAM or storage later?",
-        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models â€” check before buying if upgradeability matters."
       },
       {
         "q": "Does it have a dedicated graphics card?",
@@ -979,7 +979,7 @@
     "discount_pct": 10,
     "stock": 38,
     "rating": 3.8,
-    "image_url": "/images/001-phone.jpg",
+    "image_url": "/images/Samsung Galaxy S25.jpg",
     "specs": {
       "cpu": "Snapdragon 8 Gen 4",
       "ram_gb": 12,
@@ -1009,7 +1009,7 @@
       },
       {
         "q": "Does it have expandable storage?",
-        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+        "a": "No microSD slot on this model â€” choose the storage tier you need at purchase time."
       }
     ],
     "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
@@ -1060,7 +1060,7 @@
     "discount_pct": 8,
     "stock": 1,
     "rating": 3.7,
-    "image_url": "/images/002-phone.jpg",
+    "image_url": "/images/Google Pixel 9.jpg",
     "specs": {
       "cpu": "Exynos 1480",
       "ram_gb": 8,
@@ -1090,7 +1090,7 @@
       },
       {
         "q": "Does it have expandable storage?",
-        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+        "a": "No microSD slot on this model â€” choose the storage tier you need at purchase time."
       }
     ],
     "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
@@ -1121,7 +1121,7 @@
     "discount_pct": 0,
     "stock": 5,
     "rating": 4.5,
-    "image_url": "/images/003-phone.jpg",
+    "image_url": "/images/Apple iPhone 15.jpg",
     "specs": {
       "cpu": "Apple A16 Bionic",
       "ram_gb": 6,
@@ -1151,7 +1151,7 @@
       },
       {
         "q": "Does it have expandable storage?",
-        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+        "a": "No microSD slot on this model â€” choose the storage tier you need at purchase time."
       }
     ],
     "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
@@ -1177,7 +1177,7 @@
     "discount_pct": 0,
     "stock": 16,
     "rating": 4.2,
-    "image_url": "/images/004-phone.jpg",
+    "image_url": "/images/Sony WH-1000XM5.jpg",
     "specs": {
       "cpu": "Apple A17 Pro",
       "ram_gb": 8,
@@ -1207,7 +1207,7 @@
       },
       {
         "q": "Does it have expandable storage?",
-        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+        "a": "No microSD slot on this model â€” choose the storage tier you need at purchase time."
       }
     ],
     "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
@@ -1233,7 +1233,7 @@
     "discount_pct": 8,
     "stock": 23,
     "rating": 4.1,
-    "image_url": "/images/005-phone.jpg",
+    "image_url": "/images/Xiaomi 14 Ultra.jpg",
     "specs": {
       "cpu": "Snapdragon 7s Gen 2",
       "ram_gb": 8,
@@ -1263,7 +1263,7 @@
       },
       {
         "q": "Does it have expandable storage?",
-        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+        "a": "No microSD slot on this model â€” choose the storage tier you need at purchase time."
       }
     ],
     "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
@@ -1294,7 +1294,7 @@
     "discount_pct": 5,
     "stock": 1,
     "rating": 4.3,
-    "image_url": "/images/006-phone.jpg",
+    "image_url": "/images/Infinix Zero 30.png",
     "specs": {
       "cpu": "Dimensity 8300 Ultra",
       "ram_gb": 12,
@@ -1324,7 +1324,7 @@
       },
       {
         "q": "Does it have expandable storage?",
-        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+        "a": "No microSD slot on this model â€” choose the storage tier you need at purchase time."
       }
     ],
     "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
@@ -1350,7 +1350,7 @@
     "discount_pct": 0,
     "stock": 4,
     "rating": 4.7,
-    "image_url": "/images/007-phone.jpg",
+    "image_url": "/images/OnePlus Nord CE4.png",
     "specs": {
       "cpu": "Snapdragon 7 Gen 3",
       "ram_gb": 8,
@@ -1380,7 +1380,7 @@
       },
       {
         "q": "Does it have expandable storage?",
-        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+        "a": "No microSD slot on this model â€” choose the storage tier you need at purchase time."
       }
     ],
     "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
@@ -1406,7 +1406,7 @@
     "discount_pct": 8,
     "stock": 13,
     "rating": 4.2,
-    "image_url": "/images/008-phone.jpg",
+    "image_url": "/images/Nothing Phone 2.jpg",
     "specs": {
       "cpu": "Snapdragon 8 Gen 3",
       "ram_gb": 16,
@@ -1436,7 +1436,7 @@
       },
       {
         "q": "Does it have expandable storage?",
-        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+        "a": "No microSD slot on this model â€” choose the storage tier you need at purchase time."
       }
     ],
     "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
@@ -1462,7 +1462,7 @@
     "discount_pct": 0,
     "stock": 6,
     "rating": 4.4,
-    "image_url": "/images/009-phone.jpg",
+    "image_url": "/images/Realme GT 6.jpg",
     "specs": {
       "cpu": "Snapdragon 7s Gen 2",
       "ram_gb": 8,
@@ -1492,7 +1492,7 @@
       },
       {
         "q": "Does it have expandable storage?",
-        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+        "a": "No microSD slot on this model â€” choose the storage tier you need at purchase time."
       }
     ],
     "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
@@ -1523,7 +1523,7 @@
     "discount_pct": 0,
     "stock": 25,
     "rating": 4.5,
-    "image_url": "/images/010-phone.jpg",
+    "image_url": "/images/Vivo V30.png",
     "specs": {
       "cpu": "Snapdragon 7 Gen 3",
       "ram_gb": 8,
@@ -1553,7 +1553,7 @@
       },
       {
         "q": "Does it have expandable storage?",
-        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+        "a": "No microSD slot on this model â€” choose the storage tier you need at purchase time."
       }
     ],
     "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
@@ -1579,7 +1579,7 @@
     "discount_pct": 8,
     "stock": 8,
     "rating": 4.1,
-    "image_url": "/images/011-phone.jpg",
+    "image_url": "/images/Google Pixel 9.jpg",
     "specs": {
       "cpu": "Google Tensor G3",
       "ram_gb": 8,
@@ -1609,7 +1609,7 @@
       },
       {
         "q": "Does it have expandable storage?",
-        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+        "a": "No microSD slot on this model â€” choose the storage tier you need at purchase time."
       }
     ],
     "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
@@ -1640,7 +1640,7 @@
     "discount_pct": 0,
     "stock": 3,
     "rating": 4.4,
-    "image_url": "/images/012-phone.jpg",
+    "image_url": "/images/Nothing Phone 2.jpg",
     "specs": {
       "cpu": "Dimensity 7200 Pro",
       "ram_gb": 8,
@@ -1670,7 +1670,7 @@
       },
       {
         "q": "Does it have expandable storage?",
-        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+        "a": "No microSD slot on this model â€” choose the storage tier you need at purchase time."
       }
     ],
     "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
@@ -1696,7 +1696,7 @@
     "discount_pct": 8,
     "stock": 31,
     "rating": 4.2,
-    "image_url": "/images/013-phone.jpg",
+    "image_url": "/images/Samsung Galaxy S25.jpg",
     "specs": {
       "cpu": "Snapdragon 8 Gen 3",
       "ram_gb": 12,
@@ -1726,7 +1726,7 @@
       },
       {
         "q": "Does it have expandable storage?",
-        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+        "a": "No microSD slot on this model â€” choose the storage tier you need at purchase time."
       }
     ],
     "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
@@ -1752,7 +1752,7 @@
     "discount_pct": 8,
     "stock": 16,
     "rating": 4.7,
-    "image_url": "/images/014-phone.jpg",
+    "image_url": "/images/Infinix Zero 30.png",
     "specs": {
       "cpu": "Dimensity 8020",
       "ram_gb": 8,
@@ -1782,7 +1782,7 @@
       },
       {
         "q": "Does it have expandable storage?",
-        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+        "a": "No microSD slot on this model â€” choose the storage tier you need at purchase time."
       }
     ],
     "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
@@ -1813,7 +1813,7 @@
     "discount_pct": 10,
     "stock": 13,
     "rating": 4.9,
-    "image_url": "/images/001-shoe.jpg",
+    "image_url": "/images/Nike Air Zoom Pegasus 40.jpg",
     "specs": {
       "weight_g": 260,
       "cushioning": "neutral cushioned",
@@ -1870,7 +1870,7 @@
     "discount_pct": 20,
     "stock": 10,
     "rating": 3.9,
-    "image_url": "/images/002-shoe.jpg",
+    "image_url": "/images/Nike Air Zoom Pegasus 40.jpg",
     "specs": {
       "weight_g": 300,
       "cushioning": "max cushioned",
@@ -1922,7 +1922,7 @@
     "discount_pct": 15,
     "stock": 7,
     "rating": 4.8,
-    "image_url": "/images/003-shoe.jpg",
+    "image_url": "/images/Adidas Ultraboost Light.jpg",
     "specs": {
       "weight_g": 290,
       "cushioning": "neutral cushioned",
@@ -1974,7 +1974,7 @@
     "discount_pct": 20,
     "stock": 36,
     "rating": 4.4,
-    "image_url": "/images/004-shoe.jpg",
+    "image_url": "/images/Adidas Ultraboost Light.jpg",
     "specs": {
       "weight_g": 190,
       "cushioning": "carbon-plated racing",
@@ -2031,7 +2031,7 @@
     "discount_pct": 10,
     "stock": 29,
     "rating": 4.1,
-    "image_url": "/images/005-shoe.jpg",
+    "image_url": "/images/Asics Gel-Kayano 30.jpg",
     "specs": {
       "weight_g": 310,
       "cushioning": "stability",
@@ -2088,7 +2088,7 @@
     "discount_pct": 0,
     "stock": 32,
     "rating": 4.1,
-    "image_url": "/images/006-shoe.jpg",
+    "image_url": "/images/ASICS Gel-Cumulus 25.jpg",
     "specs": {
       "weight_g": 300,
       "cushioning": "max cushioned",
@@ -2140,7 +2140,7 @@
     "discount_pct": 15,
     "stock": 34,
     "rating": 4.6,
-    "image_url": "/images/007-shoe.jpg",
+    "image_url": "/images/Brooks Ghost 16.jpg",
     "specs": {
       "weight_g": 280,
       "cushioning": "neutral cushioned",
@@ -2197,7 +2197,7 @@
     "discount_pct": 0,
     "stock": 6,
     "rating": 4.6,
-    "image_url": "/images/008-shoe.jpg",
+    "image_url": "/images/Brooks Adrenaline GTS 23.jpg",
     "specs": {
       "weight_g": 290,
       "cushioning": "stability",
@@ -2254,7 +2254,7 @@
     "discount_pct": 10,
     "stock": 32,
     "rating": 4.3,
-    "image_url": "/images/009-shoe.jpg",
+    "image_url": "/images/New Balance Fresh Foam 1080 v14.jpg",
     "specs": {
       "weight_g": 290,
       "cushioning": "neutral cushioned",
@@ -2311,7 +2311,7 @@
     "discount_pct": 0,
     "stock": 40,
     "rating": 4.9,
-    "image_url": "/images/010-shoe.jpg",
+    "image_url": "/images/Hoka Clifton 9.jpg",
     "specs": {
       "weight_g": 270,
       "cushioning": "max cushioned",
@@ -2368,7 +2368,7 @@
     "discount_pct": 0,
     "stock": 44,
     "rating": 4.8,
-    "image_url": "/images/011-shoe.jpg",
+    "image_url": "/images/Hoka Speedgoat 5 1.jpg",
     "specs": {
       "weight_g": 290,
       "cushioning": "trail",
@@ -2420,7 +2420,7 @@
     "discount_pct": 10,
     "stock": 23,
     "rating": 4.8,
-    "image_url": "/images/012-shoe.jpg",
+    "image_url": "/images/Saucony Endorphin Speed 4 1.jpg",
     "specs": {
       "weight_g": 250,
       "cushioning": "carbon-plated tempo",
@@ -2472,7 +2472,7 @@
     "discount_pct": 10,
     "stock": 49,
     "rating": 4.4,
-    "image_url": "/images/001-headphone.jpg",
+    "image_url": "/images/Sony WH-1000XM5.jpg",
     "specs": {
       "form_factor": "over-ear",
       "noise_cancellation": true,
@@ -2498,7 +2498,7 @@
       },
       {
         "q": "How long does the battery last with ANC on?",
-        "a": "With ANC on, expect somewhat less than the rated 30 hours — roughly 15-20% lower."
+        "a": "With ANC on, expect somewhat less than the rated 30 hours â€” roughly 15-20% lower."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -2524,7 +2524,7 @@
     "discount_pct": 15,
     "stock": 1,
     "rating": 3.9,
-    "image_url": "/images/002-headphone.jpg",
+    "image_url": "/images/Sony WF-1000XM5.jpg",
     "specs": {
       "form_factor": "in-ear",
       "noise_cancellation": true,
@@ -2550,7 +2550,7 @@
       },
       {
         "q": "How long does the battery last with ANC on?",
-        "a": "With ANC on, expect somewhat less than the rated 8 hours — roughly 15-20% lower."
+        "a": "With ANC on, expect somewhat less than the rated 8 hours â€” roughly 15-20% lower."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -2581,7 +2581,7 @@
     "discount_pct": 0,
     "stock": 24,
     "rating": 4.7,
-    "image_url": "/images/003-headphone.jpg",
+    "image_url": "/images/Bose QuietComfort Ultra 1.jpg",
     "specs": {
       "form_factor": "over-ear",
       "noise_cancellation": true,
@@ -2607,7 +2607,7 @@
       },
       {
         "q": "How long does the battery last with ANC on?",
-        "a": "With ANC on, expect somewhat less than the rated 24 hours — roughly 15-20% lower."
+        "a": "With ANC on, expect somewhat less than the rated 24 hours â€” roughly 15-20% lower."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -2633,7 +2633,7 @@
     "discount_pct": 10,
     "stock": 52,
     "rating": 4.7,
-    "image_url": "/images/004-headphone.jpg",
+    "image_url": "/images/Bose QuietComfort Earbuds II.jpg",
     "specs": {
       "form_factor": "in-ear",
       "noise_cancellation": true,
@@ -2659,7 +2659,7 @@
       },
       {
         "q": "How long does the battery last with ANC on?",
-        "a": "With ANC on, expect somewhat less than the rated 6 hours — roughly 15-20% lower."
+        "a": "With ANC on, expect somewhat less than the rated 6 hours â€” roughly 15-20% lower."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -2685,7 +2685,7 @@
     "discount_pct": 10,
     "stock": 17,
     "rating": 4.7,
-    "image_url": "/images/005-headphone.jpg",
+    "image_url": "/images/Apple AirPods Pro 2.png",
     "specs": {
       "form_factor": "in-ear",
       "noise_cancellation": true,
@@ -2711,7 +2711,7 @@
       },
       {
         "q": "How long does the battery last with ANC on?",
-        "a": "With ANC on, expect somewhat less than the rated 6 hours — roughly 15-20% lower."
+        "a": "With ANC on, expect somewhat less than the rated 6 hours â€” roughly 15-20% lower."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -2742,7 +2742,7 @@
     "discount_pct": 0,
     "stock": 56,
     "rating": 4.9,
-    "image_url": "/images/006-headphone.jpg",
+    "image_url": "/images/JBL Tune 760NC 1.jpg",
     "specs": {
       "form_factor": "over-ear",
       "noise_cancellation": true,
@@ -2768,7 +2768,7 @@
       },
       {
         "q": "How long does the battery last with ANC on?",
-        "a": "With ANC on, expect somewhat less than the rated 50 hours — roughly 15-20% lower."
+        "a": "With ANC on, expect somewhat less than the rated 50 hours â€” roughly 15-20% lower."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -2799,7 +2799,7 @@
     "discount_pct": 10,
     "stock": 27,
     "rating": 4.4,
-    "image_url": "/images/007-headphone.jpg",
+    "image_url": "/images/JBL Live Pro 2 1.jpg",
     "specs": {
       "form_factor": "in-ear",
       "noise_cancellation": true,
@@ -2825,7 +2825,7 @@
       },
       {
         "q": "How long does the battery last with ANC on?",
-        "a": "With ANC on, expect somewhat less than the rated 8 hours — roughly 15-20% lower."
+        "a": "With ANC on, expect somewhat less than the rated 8 hours â€” roughly 15-20% lower."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -2856,7 +2856,7 @@
     "discount_pct": 15,
     "stock": 0,
     "rating": 4.3,
-    "image_url": "/images/008-headphone.jpg",
+    "image_url": "/images/Sennheiser Momentum 4 1.jpg",
     "specs": {
       "form_factor": "over-ear",
       "noise_cancellation": true,
@@ -2882,7 +2882,7 @@
       },
       {
         "q": "How long does the battery last with ANC on?",
-        "a": "With ANC on, expect somewhat less than the rated 60 hours — roughly 15-20% lower."
+        "a": "With ANC on, expect somewhat less than the rated 60 hours â€” roughly 15-20% lower."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -2913,7 +2913,7 @@
     "discount_pct": 10,
     "stock": 42,
     "rating": 4.7,
-    "image_url": "/images/009-headphone.jpg",
+    "image_url": "/images/Anker Soundcore Space Q45 1.jpg",
     "specs": {
       "form_factor": "over-ear",
       "noise_cancellation": true,
@@ -2939,7 +2939,7 @@
       },
       {
         "q": "How long does the battery last with ANC on?",
-        "a": "With ANC on, expect somewhat less than the rated 50 hours — roughly 15-20% lower."
+        "a": "With ANC on, expect somewhat less than the rated 50 hours â€” roughly 15-20% lower."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -2970,7 +2970,7 @@
     "discount_pct": 10,
     "stock": 35,
     "rating": 3.9,
-    "image_url": "/images/010-headphone.jpg",
+    "image_url": "/images/Xiaomi Redmi Buds 5 Pro.webp",
     "specs": {
       "form_factor": "in-ear",
       "noise_cancellation": true,
@@ -2996,7 +2996,7 @@
       },
       {
         "q": "How long does the battery last with ANC on?",
-        "a": "With ANC on, expect somewhat less than the rated 9 hours — roughly 15-20% lower."
+        "a": "With ANC on, expect somewhat less than the rated 9 hours â€” roughly 15-20% lower."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -3027,7 +3027,7 @@
     "discount_pct": 0,
     "stock": 19,
     "rating": 3.9,
-    "image_url": "/images/001-watch.jpg",
+    "image_url": "/images/Apple Watch Series 9.png",
     "specs": {
       "battery_life_days": 18,
       "gps": "GPS",
@@ -3053,7 +3053,7 @@
       },
       {
         "q": "Does it work with both Android and iPhone?",
-        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+        "a": "Check compatibility before buying â€” some brands (like Apple Watch) are locked to one ecosystem, others work with both."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -3084,7 +3084,7 @@
     "discount_pct": 12,
     "stock": 10,
     "rating": 4.4,
-    "image_url": "/images/002-watch.jpg",
+    "image_url": "/images/Samsung Galaxy Watch6.jpg",
     "specs": {
       "battery_life_days": 40,
       "gps": "GPS",
@@ -3110,7 +3110,7 @@
       },
       {
         "q": "Does it work with both Android and iPhone?",
-        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+        "a": "Check compatibility before buying â€” some brands (like Apple Watch) are locked to one ecosystem, others work with both."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -3136,7 +3136,7 @@
     "discount_pct": 0,
     "stock": 9,
     "rating": 3.6,
-    "image_url": "/images/003-watch.jpg",
+    "image_url": "/images/Garmin Forerunner 265.png",
     "specs": {
       "battery_life_days": 20,
       "gps": "GPS",
@@ -3162,7 +3162,7 @@
       },
       {
         "q": "Does it work with both Android and iPhone?",
-        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+        "a": "Check compatibility before buying â€” some brands (like Apple Watch) are locked to one ecosystem, others work with both."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -3188,7 +3188,7 @@
     "discount_pct": 0,
     "stock": 45,
     "rating": 4.4,
-    "image_url": "/images/004-watch.jpg",
+    "image_url": "/images/Garmin Fenix 7.jpg",
     "specs": {
       "battery_life_days": 18,
       "gps": "GPS + multi-band",
@@ -3214,7 +3214,7 @@
       },
       {
         "q": "Does it work with both Android and iPhone?",
-        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+        "a": "Check compatibility before buying â€” some brands (like Apple Watch) are locked to one ecosystem, others work with both."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -3240,7 +3240,7 @@
     "discount_pct": 12,
     "stock": 14,
     "rating": 3.8,
-    "image_url": "/images/005-watch.jpg",
+    "image_url": "/images/Amazfit GTR 4.jpg",
     "specs": {
       "battery_life_days": 14,
       "gps": "GPS",
@@ -3266,7 +3266,7 @@
       },
       {
         "q": "Does it work with both Android and iPhone?",
-        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+        "a": "Check compatibility before buying â€” some brands (like Apple Watch) are locked to one ecosystem, others work with both."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -3292,7 +3292,7 @@
     "discount_pct": 12,
     "stock": 8,
     "rating": 4.6,
-    "image_url": "/images/006-watch.jpg",
+    "image_url": "/images/Xiaomi Redmi Watch 4.jpg",
     "specs": {
       "battery_life_days": 20,
       "gps": "GPS",
@@ -3318,7 +3318,7 @@
       },
       {
         "q": "Does it work with both Android and iPhone?",
-        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+        "a": "Check compatibility before buying â€” some brands (like Apple Watch) are locked to one ecosystem, others work with both."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -3349,7 +3349,7 @@
     "discount_pct": 12,
     "stock": 28,
     "rating": 3.9,
-    "image_url": "/images/007-watch.jpg",
+    "image_url": "/images/Fitbit Charge 6.jpg",
     "specs": {
       "battery_life_days": 7,
       "gps": "GPS",
@@ -3375,7 +3375,7 @@
       },
       {
         "q": "Does it work with both Android and iPhone?",
-        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+        "a": "Check compatibility before buying â€” some brands (like Apple Watch) are locked to one ecosystem, others work with both."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
@@ -3406,7 +3406,7 @@
     "discount_pct": 0,
     "stock": 45,
     "rating": 3.9,
-    "image_url": "/images/008-watch.jpg",
+    "image_url": "/images/Noise ColorFit Pro 5.jpg",
     "specs": {
       "battery_life_days": 7,
       "gps": "None",
@@ -3432,7 +3432,7 @@
       },
       {
         "q": "Does it work with both Android and iPhone?",
-        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+        "a": "Check compatibility before buying â€” some brands (like Apple Watch) are locked to one ecosystem, others work with both."
       }
     ],
     "warranty": "One year manufacturer warranty covering hardware defects.",
