@@ -1,0 +1,3457 @@
+[
+  {
+    "sku": "LAP-001",
+    "name": "Lenovo ThinkPad E14 Gen 5",
+    "category": "Laptop",
+    "brand": "Lenovo",
+    "price": 86400,
+    "discount_pct": 0,
+    "stock": 23,
+    "rating": 3.9,
+    "image_url": "/images/001-laptop.jpg",
+    "specs": {
+      "cpu": "AMD Ryzen 7 7730U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "storage_type": "NVMe SSD",
+      "display_inch": 14,
+      "display_panel": "IPS",
+      "weight_kg": 1.41,
+      "battery_wh": 57,
+      "ports": "USB-C, HDMI, RJ45"
+    },
+    "description": "A durable business laptop built for long working sessions and frequent travel. The AMD Ryzen 7 7730U handles day-to-day tasks smoothly, paired with 16GB of RAM and a 512GB NVMe SSD for fast boot and load times. The 14-inch IPS display keeps text and colours sharp for long sessions.",
+    "features": [
+      "16GB RAM for smooth multitasking across browser tabs and apps",
+      "512GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 57Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "Yes. The AMD Ryzen 7 7730U and 16GB RAM comfortably run IDEs, Docker containers and local databases on the ThinkPad E14 Gen 5 at the same time."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "No, it uses integrated graphics and is not intended for heavy gaming or GPU rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Imran K.",
+        "rating": 3,
+        "body": "Good performance but the display is dim outdoors. Fan gets audible under sustained load."
+      },
+      {
+        "author": "Rakib H.",
+        "rating": 5,
+        "body": "Been using it for backend development for four months. Handles Docker and Postgres locally with no slowdown."
+      },
+      {
+        "author": "Tanjil R.",
+        "rating": 5,
+        "body": "Bought this for my CS coursework. Compiles large Java projects fast, and the keyboard makes long coding sessions comfortable."
+      },
+      {
+        "author": "Mahfuza A.",
+        "rating": 4,
+        "body": "Solid build quality, survived a couple of drops from my desk without a scratch. Battery holds up through a full workday of browsing and docs."
+      },
+      {
+        "author": "Shakib U.",
+        "rating": 5,
+        "body": "Runs three Docker containers plus VS Code plus Chrome with 30 tabs without breaking a sweat. Best value laptop I have owned."
+      },
+      {
+        "author": "Farhana K.",
+        "rating": 2,
+        "body": "Had to send it in for repair after two months - the hinge started creaking. Support was slow to respond."
+      },
+      {
+        "author": "Rifat H.",
+        "rating": 4,
+        "body": "Great for remote work. The webcam privacy shutter is a nice touch and the mic quality on calls is better than my old ultrabook."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-002",
+    "name": "Apple MacBook Air M3 13-inch",
+    "category": "Laptop",
+    "brand": "Apple",
+    "price": 313900,
+    "discount_pct": 0,
+    "stock": 18,
+    "rating": 4.1,
+    "image_url": "/images/002-laptop.jpg",
+    "specs": {
+      "cpu": "Apple M3",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "storage_type": "NVMe SSD",
+      "display_inch": 13.6,
+      "display_panel": "Liquid Retina",
+      "weight_kg": 1.24,
+      "battery_wh": 52.6,
+      "ports": "USB-C, HDMI, RJ45"
+    },
+    "description": "A slim, lightweight laptop designed to be carried everywhere without weighing you down. The Apple M3 handles day-to-day tasks smoothly, paired with 8GB of RAM and a 256GB NVMe SSD for fast boot and load times. The 13.6-inch Liquid Retina display keeps text and colours sharp for long sessions.",
+    "features": [
+      "8GB RAM for smooth multitasking across browser tabs and apps",
+      "256GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 52.6Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "Yes for web and app development on the MacBook Air M3 13-inch — the Apple M3 handles it well, though heavy virtualization on 8GB RAM will run warm."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "No, it uses integrated graphics and is not intended for heavy gaming or GPU rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Farah T.",
+        "rating": 5,
+        "body": "Perfect for carrying around campus all day. Barely notice the weight in my bag."
+      },
+      {
+        "author": "Priya S.",
+        "rating": 4,
+        "body": "Silent, fast, and the battery genuinely lasts a full workday."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-003",
+    "name": "Apple MacBook Pro 14 M3",
+    "category": "Laptop",
+    "brand": "Apple",
+    "price": 293000,
+    "discount_pct": 10,
+    "stock": 0,
+    "rating": 4.3,
+    "image_url": "/images/003-laptop.jpg",
+    "specs": {
+      "cpu": "Apple M3 Pro",
+      "ram_gb": 18,
+      "storage_gb": 512,
+      "storage_type": "NVMe SSD",
+      "display_inch": 14.2,
+      "display_panel": "Liquid Retina XDR",
+      "weight_kg": 1.61,
+      "battery_wh": 70,
+      "ports": "USB-C, USB-A, HDMI"
+    },
+    "description": "A powerful machine aimed at video editing, 3D work and other demanding creative pipelines. The Apple M3 Pro handles day-to-day tasks smoothly, paired with 18GB of RAM and a 512GB NVMe SSD for fast boot and load times. The 14.2-inch Liquid Retina XDR display keeps text and colours sharp for long sessions.",
+    "features": [
+      "18GB RAM for smooth multitasking across browser tabs and apps",
+      "512GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 70Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "Yes, the MacBook Pro 14 M3's Apple M3 Pro and 18GB RAM leave enough headroom for compiling large projects or running multiple VMs."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "No, it uses integrated graphics and is not intended for heavy gaming or GPU rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Tanvir R.",
+        "rating": 5,
+        "body": "Exports a 20-minute 4K timeline in a fraction of the time my old laptop took."
+      },
+      {
+        "author": "Mahin C.",
+        "rating": 4,
+        "body": "Excellent for video editing, though it does get warm under sustained render loads."
+      },
+      {
+        "author": "Lubna K.",
+        "rating": 5,
+        "body": "The screen colour accuracy is fantastic for photo editing."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-004",
+    "name": "Asus Vivobook 15",
+    "category": "Laptop",
+    "brand": "Asus",
+    "price": 31400,
+    "discount_pct": 0,
+    "stock": 22,
+    "rating": 4.1,
+    "image_url": "/images/004-laptop.jpg",
+    "specs": {
+      "cpu": "Intel Core i5-1335U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "storage_type": "NVMe SSD",
+      "display_inch": 15.6,
+      "display_panel": "IPS",
+      "weight_kg": 1.7,
+      "battery_wh": 42,
+      "ports": "2x Thunderbolt, MagSafe"
+    },
+    "description": "A well-rounded everyday laptop for browsing, office work, and light multitasking. The Intel Core i5-1335U handles day-to-day tasks smoothly, paired with 16GB of RAM and a 512GB NVMe SSD for fast boot and load times. The 15.6-inch IPS display keeps text and colours sharp for long sessions.",
+    "features": [
+      "16GB RAM for smooth multitasking across browser tabs and apps",
+      "512GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 42Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "The Vivobook 15 can handle lightweight coding and web development on its Intel Core i5-1335U, but 16GB RAM means avoiding many containers at once."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "No, it uses integrated graphics and is not intended for heavy gaming or GPU rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Shakil M.",
+        "rating": 4,
+        "body": "Does everything I need for browsing, spreadsheets and video calls without lag."
+      },
+      {
+        "author": "Anika F.",
+        "rating": 3,
+        "body": "Fine for basic tasks but multitasking with many tabs slows it down."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-005",
+    "name": "Asus ROG Strix G16",
+    "category": "Laptop",
+    "brand": "Asus",
+    "price": 81600,
+    "discount_pct": 0,
+    "stock": 12,
+    "rating": 3.6,
+    "image_url": "/images/005-laptop.jpg",
+    "specs": {
+      "cpu": "Intel Core i7-13650HX",
+      "ram_gb": 16,
+      "storage_gb": 1024,
+      "storage_type": "NVMe SSD",
+      "display_inch": 16,
+      "display_panel": "IPS 165Hz",
+      "weight_kg": 2.5,
+      "battery_wh": 90,
+      "ports": "2x Thunderbolt, MagSafe"
+    },
+    "description": "A gaming laptop with a high refresh-rate display and enough power for modern AAA titles. The Intel Core i7-13650HX handles day-to-day tasks smoothly, paired with 16GB of RAM and a 1024GB NVMe SSD for fast boot and load times. The 16-inch IPS 165Hz display keeps text and colours sharp for long sessions.",
+    "features": [
+      "16GB RAM for smooth multitasking across browser tabs and apps",
+      "1024GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 90Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "Yes — the ROG Strix G16's Intel Core i7-13650HX and 16GB RAM are strong enough for compiling, containers and even local ML experiments."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "Yes, it includes a discrete GPU suited to gaming and rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Zubair H.",
+        "rating": 5,
+        "body": "Runs modern titles at high settings smoothly. Fans are loud but performance is worth it."
+      },
+      {
+        "author": "Mim A.",
+        "rating": 4,
+        "body": "Great for gaming and streaming at the same time, though battery drains fast unplugged."
+      },
+      {
+        "author": "Kabir S.",
+        "rating": 4,
+        "body": "Keyboard and RGB are a nice touch, thermals are well managed for the price."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-006",
+    "name": "HP Pavilion 14",
+    "category": "Laptop",
+    "brand": "HP",
+    "price": 226500,
+    "discount_pct": 0,
+    "stock": 17,
+    "rating": 3.9,
+    "image_url": "/images/006-laptop.jpg",
+    "specs": {
+      "cpu": "Intel Core i5-1235U",
+      "ram_gb": 8,
+      "storage_gb": 512,
+      "storage_type": "NVMe SSD",
+      "display_inch": 14,
+      "display_panel": "IPS",
+      "weight_kg": 1.46,
+      "battery_wh": 43,
+      "ports": "USB-C, USB-A, HDMI"
+    },
+    "description": "A well-rounded everyday laptop for browsing, office work, and light multitasking. The Intel Core i5-1235U handles day-to-day tasks smoothly, paired with 8GB of RAM and a 512GB NVMe SSD for fast boot and load times. The 14-inch IPS display keeps text and colours sharp for long sessions.",
+    "features": [
+      "8GB RAM for smooth multitasking across browser tabs and apps",
+      "512GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 43Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "The Pavilion 14 can handle lightweight coding and web development on its Intel Core i5-1235U, but 8GB RAM means avoiding many containers at once."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "No, it uses integrated graphics and is not intended for heavy gaming or GPU rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Rafiul I.",
+        "rating": 4,
+        "body": "Good value. Boots fast thanks to the SSD."
+      },
+      {
+        "author": "Shakil M.",
+        "rating": 4,
+        "body": "Does everything I need for browsing, spreadsheets and video calls without lag."
+      },
+      {
+        "author": "Anika F.",
+        "rating": 3,
+        "body": "Fine for basic tasks but multitasking with many tabs slows it down."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-007",
+    "name": "HP Omen 16",
+    "category": "Laptop",
+    "brand": "HP",
+    "price": 52000,
+    "discount_pct": 12,
+    "stock": 7,
+    "rating": 4.6,
+    "image_url": "/images/007-laptop.jpg",
+    "specs": {
+      "cpu": "AMD Ryzen 9 7940HS",
+      "ram_gb": 32,
+      "storage_gb": 1024,
+      "storage_type": "NVMe SSD",
+      "display_inch": 16.1,
+      "display_panel": "IPS 240Hz",
+      "weight_kg": 2.5,
+      "battery_wh": 83,
+      "ports": "USB-C, HDMI, RJ45"
+    },
+    "description": "A gaming laptop with a high refresh-rate display and enough power for modern AAA titles. The AMD Ryzen 9 7940HS handles day-to-day tasks smoothly, paired with 32GB of RAM and a 1024GB NVMe SSD for fast boot and load times. The 16.1-inch IPS 240Hz display keeps text and colours sharp for long sessions.",
+    "features": [
+      "32GB RAM for smooth multitasking across browser tabs and apps",
+      "1024GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 83Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "Yes — the Omen 16's AMD Ryzen 9 7940HS and 32GB RAM are strong enough for compiling, containers and even local ML experiments."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "Yes, it includes a discrete GPU suited to gaming and rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Zubair H.",
+        "rating": 5,
+        "body": "Runs modern titles at high settings smoothly. Fans are loud but performance is worth it."
+      },
+      {
+        "author": "Mim A.",
+        "rating": 4,
+        "body": "Great for gaming and streaming at the same time, though battery drains fast unplugged."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-008",
+    "name": "Dell Inspiron 15 3520",
+    "category": "Laptop",
+    "brand": "Dell",
+    "price": 173700,
+    "discount_pct": 8,
+    "stock": 20,
+    "rating": 4.7,
+    "image_url": "/images/008-laptop.jpg",
+    "specs": {
+      "cpu": "Intel Core i3-1215U",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "storage_type": "NVMe SSD",
+      "display_inch": 15.6,
+      "display_panel": "TN",
+      "weight_kg": 1.65,
+      "battery_wh": 41,
+      "ports": "USB-C, HDMI, RJ45"
+    },
+    "description": "An affordable laptop that covers the basics — browsing, documents and video calls — without excess. The Intel Core i3-1215U handles day-to-day tasks smoothly, paired with 8GB of RAM and a 256GB NVMe SSD for fast boot and load times. The 15.6-inch TN display keeps text and colours sharp for long sessions.",
+    "features": [
+      "8GB RAM for smooth multitasking across browser tabs and apps",
+      "256GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 41Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "The Inspiron 15 3520 can run a code editor and a browser on its Intel Core i3-1215U, but with 8GB RAM avoid heavy IDEs or multiple Docker containers."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "No, it uses integrated graphics and is not intended for heavy gaming or GPU rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Arif D.",
+        "rating": 3,
+        "body": "Screen quality is average but acceptable at this price point."
+      },
+      {
+        "author": "Sultana P.",
+        "rating": 4,
+        "body": "Does the job for browsing and office work. Not for heavy multitasking."
+      },
+      {
+        "author": "Nusrat J.",
+        "rating": 4,
+        "body": "Great budget pick for students who just need documents and browsing."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-009",
+    "name": "Dell XPS 13 Plus",
+    "category": "Laptop",
+    "brand": "Dell",
+    "price": 65400,
+    "discount_pct": 10,
+    "stock": 20,
+    "rating": 3.7,
+    "image_url": "/images/009-laptop.jpg",
+    "specs": {
+      "cpu": "Intel Core i7-1360P",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "storage_type": "NVMe SSD",
+      "display_inch": 13.4,
+      "display_panel": "OLED",
+      "weight_kg": 1.26,
+      "battery_wh": 55,
+      "ports": "USB-C, USB-A, HDMI"
+    },
+    "description": "A slim, lightweight laptop designed to be carried everywhere without weighing you down. The Intel Core i7-1360P handles day-to-day tasks smoothly, paired with 16GB of RAM and a 512GB NVMe SSD for fast boot and load times. The 13.4-inch OLED display keeps text and colours sharp for long sessions.",
+    "features": [
+      "16GB RAM for smooth multitasking across browser tabs and apps",
+      "512GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 55Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "Yes for web and app development on the XPS 13 Plus — the Intel Core i7-1360P handles it well, though heavy virtualization on 16GB RAM will run warm."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "No, it uses integrated graphics and is not intended for heavy gaming or GPU rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Farah T.",
+        "rating": 5,
+        "body": "Perfect for carrying around campus all day. Barely notice the weight in my bag."
+      },
+      {
+        "author": "Nayeem A.",
+        "rating": 4,
+        "body": "Great screen and battery, but only two ports so I need a dongle for anything else."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-010",
+    "name": "Acer Aspire 5",
+    "category": "Laptop",
+    "brand": "Acer",
+    "price": 226900,
+    "discount_pct": 5,
+    "stock": 20,
+    "rating": 4.5,
+    "image_url": "/images/010-laptop.jpg",
+    "specs": {
+      "cpu": "AMD Ryzen 5 7530U",
+      "ram_gb": 8,
+      "storage_gb": 512,
+      "storage_type": "NVMe SSD",
+      "display_inch": 15.6,
+      "display_panel": "IPS",
+      "weight_kg": 1.76,
+      "battery_wh": 50,
+      "ports": "USB-C, HDMI, RJ45"
+    },
+    "description": "An affordable laptop that covers the basics — browsing, documents and video calls — without excess. The AMD Ryzen 5 7530U handles day-to-day tasks smoothly, paired with 8GB of RAM and a 512GB NVMe SSD for fast boot and load times. The 15.6-inch IPS display keeps text and colours sharp for long sessions.",
+    "features": [
+      "8GB RAM for smooth multitasking across browser tabs and apps",
+      "512GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 50Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "The Aspire 5 can run a code editor and a browser on its AMD Ryzen 5 7530U, but with 8GB RAM avoid heavy IDEs or multiple Docker containers."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "No, it uses integrated graphics and is not intended for heavy gaming or GPU rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Sultana P.",
+        "rating": 4,
+        "body": "Does the job for browsing and office work. Not for heavy multitasking."
+      },
+      {
+        "author": "Nusrat J.",
+        "rating": 4,
+        "body": "Great budget pick for students who just need documents and browsing."
+      },
+      {
+        "author": "Arif D.",
+        "rating": 3,
+        "body": "Screen quality is average but acceptable at this price point."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-011",
+    "name": "Acer Nitro 5",
+    "category": "Laptop",
+    "brand": "Acer",
+    "price": 193400,
+    "discount_pct": 8,
+    "stock": 8,
+    "rating": 3.6,
+    "image_url": "/images/011-laptop.jpg",
+    "specs": {
+      "cpu": "Intel Core i5-12500H",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "storage_type": "NVMe SSD",
+      "display_inch": 15.6,
+      "display_panel": "IPS 144Hz",
+      "weight_kg": 2.5,
+      "battery_wh": 57,
+      "ports": "USB-C, USB-A, HDMI"
+    },
+    "description": "A gaming laptop with a high refresh-rate display and enough power for modern AAA titles. The Intel Core i5-12500H handles day-to-day tasks smoothly, paired with 16GB of RAM and a 512GB NVMe SSD for fast boot and load times. The 15.6-inch IPS 144Hz display keeps text and colours sharp for long sessions.",
+    "features": [
+      "16GB RAM for smooth multitasking across browser tabs and apps",
+      "512GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 57Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "Yes — the Nitro 5's Intel Core i5-12500H and 16GB RAM are strong enough for compiling, containers and even local ML experiments."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "Yes, it includes a discrete GPU suited to gaming and rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Zubair H.",
+        "rating": 5,
+        "body": "Runs modern titles at high settings smoothly. Fans are loud but performance is worth it."
+      },
+      {
+        "author": "Mim A.",
+        "rating": 4,
+        "body": "Great for gaming and streaming at the same time, though battery drains fast unplugged."
+      },
+      {
+        "author": "Kabir S.",
+        "rating": 4,
+        "body": "Keyboard and RGB are a nice touch, thermals are well managed for the price."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-012",
+    "name": "MSI Modern 14",
+    "category": "Laptop",
+    "brand": "MSI",
+    "price": 268600,
+    "discount_pct": 0,
+    "stock": 8,
+    "rating": 3.7,
+    "image_url": "/images/012-laptop.jpg",
+    "specs": {
+      "cpu": "Intel Core i5-1335U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "storage_type": "NVMe SSD",
+      "display_inch": 14,
+      "display_panel": "IPS",
+      "weight_kg": 1.4,
+      "battery_wh": 52,
+      "ports": "USB-C, USB-A, HDMI"
+    },
+    "description": "A well-rounded everyday laptop for browsing, office work, and light multitasking. The Intel Core i5-1335U handles day-to-day tasks smoothly, paired with 16GB of RAM and a 512GB NVMe SSD for fast boot and load times. The 14-inch IPS display keeps text and colours sharp for long sessions.",
+    "features": [
+      "16GB RAM for smooth multitasking across browser tabs and apps",
+      "512GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 52Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "The Modern 14 can handle lightweight coding and web development on its Intel Core i5-1335U, but 16GB RAM means avoiding many containers at once."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "No, it uses integrated graphics and is not intended for heavy gaming or GPU rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Rafiul I.",
+        "rating": 4,
+        "body": "Good value. Boots fast thanks to the SSD."
+      },
+      {
+        "author": "Anika F.",
+        "rating": 3,
+        "body": "Fine for basic tasks but multitasking with many tabs slows it down."
+      },
+      {
+        "author": "Shakil M.",
+        "rating": 4,
+        "body": "Does everything I need for browsing, spreadsheets and video calls without lag."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-013",
+    "name": "Xiaomi RedmiBook 15",
+    "category": "Laptop",
+    "brand": "Xiaomi",
+    "price": 217800,
+    "discount_pct": 0,
+    "stock": 4,
+    "rating": 4.2,
+    "image_url": "/images/013-laptop.jpg",
+    "specs": {
+      "cpu": "Intel Core i3-1215U",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "storage_type": "NVMe SSD",
+      "display_inch": 15.6,
+      "display_panel": "IPS",
+      "weight_kg": 1.8,
+      "battery_wh": 42,
+      "ports": "USB-C, HDMI, RJ45"
+    },
+    "description": "An affordable laptop that covers the basics — browsing, documents and video calls — without excess. The Intel Core i3-1215U handles day-to-day tasks smoothly, paired with 8GB of RAM and a 256GB NVMe SSD for fast boot and load times. The 15.6-inch IPS display keeps text and colours sharp for long sessions.",
+    "features": [
+      "8GB RAM for smooth multitasking across browser tabs and apps",
+      "256GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 42Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "The RedmiBook 15 can run a code editor and a browser on its Intel Core i3-1215U, but with 8GB RAM avoid heavy IDEs or multiple Docker containers."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "No, it uses integrated graphics and is not intended for heavy gaming or GPU rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Sultana P.",
+        "rating": 4,
+        "body": "Does the job for browsing and office work. Not for heavy multitasking."
+      },
+      {
+        "author": "Nusrat J.",
+        "rating": 4,
+        "body": "Great budget pick for students who just need documents and browsing."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-014",
+    "name": "Samsung Galaxy Book4 Pro",
+    "category": "Laptop",
+    "brand": "Samsung",
+    "price": 111900,
+    "discount_pct": 12,
+    "stock": 13,
+    "rating": 4.3,
+    "image_url": "/images/014-laptop.jpg",
+    "specs": {
+      "cpu": "Intel Core Ultra 7 155H",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "storage_type": "NVMe SSD",
+      "display_inch": 14,
+      "display_panel": "AMOLED",
+      "weight_kg": 1.17,
+      "battery_wh": 63,
+      "ports": "2x Thunderbolt, MagSafe"
+    },
+    "description": "A slim, lightweight laptop designed to be carried everywhere without weighing you down. The Intel Core Ultra 7 155H handles day-to-day tasks smoothly, paired with 16GB of RAM and a 512GB NVMe SSD for fast boot and load times. The 14-inch AMOLED display keeps text and colours sharp for long sessions.",
+    "features": [
+      "16GB RAM for smooth multitasking across browser tabs and apps",
+      "512GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 63Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "Yes for web and app development on the Galaxy Book4 Pro — the Intel Core Ultra 7 155H handles it well, though heavy virtualization on 16GB RAM will run warm."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "No, it uses integrated graphics and is not intended for heavy gaming or GPU rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Priya S.",
+        "rating": 4,
+        "body": "Silent, fast, and the battery genuinely lasts a full workday."
+      },
+      {
+        "author": "Nayeem A.",
+        "rating": 4,
+        "body": "Great screen and battery, but only two ports so I need a dongle for anything else."
+      },
+      {
+        "author": "Farah T.",
+        "rating": 5,
+        "body": "Perfect for carrying around campus all day. Barely notice the weight in my bag."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-015",
+    "name": "Lenovo Legion 5 Pro",
+    "category": "Laptop",
+    "brand": "Lenovo",
+    "price": 318000,
+    "discount_pct": 0,
+    "stock": 21,
+    "rating": 4.5,
+    "image_url": "/images/015-laptop.jpg",
+    "specs": {
+      "cpu": "AMD Ryzen 7 7745HX",
+      "ram_gb": 16,
+      "storage_gb": 1024,
+      "storage_type": "NVMe SSD",
+      "display_inch": 16,
+      "display_panel": "IPS 165Hz",
+      "weight_kg": 2.5,
+      "battery_wh": 80,
+      "ports": "USB-C, USB-A, HDMI"
+    },
+    "description": "A gaming laptop with a high refresh-rate display and enough power for modern AAA titles. The AMD Ryzen 7 7745HX handles day-to-day tasks smoothly, paired with 16GB of RAM and a 1024GB NVMe SSD for fast boot and load times. The 16-inch IPS 165Hz display keeps text and colours sharp for long sessions.",
+    "features": [
+      "16GB RAM for smooth multitasking across browser tabs and apps",
+      "1024GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 80Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "Yes — the Legion 5 Pro's AMD Ryzen 7 7745HX and 16GB RAM are strong enough for compiling, containers and even local ML experiments."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "Yes, it includes a discrete GPU suited to gaming and rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Kabir S.",
+        "rating": 4,
+        "body": "Keyboard and RGB are a nice touch, thermals are well managed for the price."
+      },
+      {
+        "author": "Mim A.",
+        "rating": 4,
+        "body": "Great for gaming and streaming at the same time, though battery drains fast unplugged."
+      },
+      {
+        "author": "Zubair H.",
+        "rating": 5,
+        "body": "Runs modern titles at high settings smoothly. Fans are loud but performance is worth it."
+      }
+    ]
+  },
+  {
+    "sku": "LAP-016",
+    "name": "Lenovo IdeaPad Slim 3",
+    "category": "Laptop",
+    "brand": "Lenovo",
+    "price": 181900,
+    "discount_pct": 8,
+    "stock": 5,
+    "rating": 4.1,
+    "image_url": "/images/016-laptop.jpg",
+    "specs": {
+      "cpu": "Intel Core i3-1315U",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "storage_type": "NVMe SSD",
+      "display_inch": 15.6,
+      "display_panel": "IPS",
+      "weight_kg": 1.6,
+      "battery_wh": 45,
+      "ports": "USB-C, USB-A, HDMI"
+    },
+    "description": "An affordable laptop that covers the basics — browsing, documents and video calls — without excess. The Intel Core i3-1315U handles day-to-day tasks smoothly, paired with 8GB of RAM and a 256GB NVMe SSD for fast boot and load times. The 15.6-inch IPS display keeps text and colours sharp for long sessions.",
+    "features": [
+      "8GB RAM for smooth multitasking across browser tabs and apps",
+      "256GB NVMe SSD for fast file access and quick boot times",
+      "Backlit keyboard for low-light typing",
+      "Battery rated at 45Wh for a full day of light use"
+    ],
+    "faq": [
+      {
+        "q": "Is this laptop good for programming?",
+        "a": "The IdeaPad Slim 3 can run a code editor and a browser on its Intel Core i3-1315U, but with 8GB RAM avoid heavy IDEs or multiple Docker containers."
+      },
+      {
+        "q": "Can I upgrade the RAM or storage later?",
+        "a": "Storage is upgradeable via the NVMe slot on most units; RAM may be soldered on ultraportable models — check before buying if upgradeability matters."
+      },
+      {
+        "q": "Does it have a dedicated graphics card?",
+        "a": "No, it uses integrated graphics and is not intended for heavy gaming or GPU rendering."
+      }
+    ],
+    "warranty": "Two years international carry-in warranty covering manufacturing defects. Battery is covered for one year.",
+    "reviews": [
+      {
+        "author": "Nusrat J.",
+        "rating": 4,
+        "body": "Great budget pick for students who just need documents and browsing."
+      },
+      {
+        "author": "Sultana P.",
+        "rating": 4,
+        "body": "Does the job for browsing and office work. Not for heavy multitasking."
+      },
+      {
+        "author": "Arif D.",
+        "rating": 3,
+        "body": "Screen quality is average but acceptable at this price point."
+      }
+    ]
+  },
+  {
+    "sku": "PHN-001",
+    "name": "Samsung Galaxy S25",
+    "category": "Smartphone",
+    "brand": "Samsung",
+    "price": 96200,
+    "discount_pct": 10,
+    "stock": 38,
+    "rating": 3.8,
+    "image_url": "/images/001-phone.jpg",
+    "specs": {
+      "cpu": "Snapdragon 8 Gen 4",
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "display_inch": 6.2,
+      "display_panel": "AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 4000,
+      "main_camera_mp": 50,
+      "weight_g": 207
+    },
+    "description": "The Samsung Galaxy S25 pairs a Snapdragon 8 Gen 4 chipset with 12GB RAM for smooth day-to-day performance. Its 6.2-inch 120Hz AMOLED display makes scrolling and gaming feel fluid, and the 50MP main camera handles everyday photography well in most lighting.",
+    "features": [
+      "120Hz AMOLED display for smoother scrolling and gaming",
+      "4000mAh battery for all-day use on a single charge",
+      "50MP main camera with night mode",
+      "256GB storage for apps, photos and offline media"
+    ],
+    "faq": [
+      {
+        "q": "Does it support fast charging?",
+        "a": "Yes, it supports fast wired charging; check the box contents as some regions ship the phone without a charging brick."
+      },
+      {
+        "q": "Is the battery good for heavy use?",
+        "a": "With 4000mAh, typical mixed use (calls, social media, some gaming) lasts a full day for most users."
+      },
+      {
+        "q": "Does it have expandable storage?",
+        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+      }
+    ],
+    "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
+    "reviews": [
+      {
+        "author": "Emon T.",
+        "rating": 3,
+        "body": "Performance is smooth but it heats up a bit while gaming."
+      },
+      {
+        "author": "Habib R.",
+        "rating": 5,
+        "body": "Camera quality is excellent in daylight and decent at night."
+      },
+      {
+        "author": "Nusaiba T.",
+        "rating": 5,
+        "body": "Camera at night is genuinely impressive for this price range. Low-light shots have very little noise."
+      },
+      {
+        "author": "Arman S.",
+        "rating": 3,
+        "body": "Performance is smooth day to day but the phone gets noticeably warm during long gaming sessions."
+      },
+      {
+        "author": "Ishrat J.",
+        "rating": 5,
+        "body": "Switched from an older Galaxy and the display upgrade alone was worth it. Colors are vivid without being oversaturated."
+      },
+      {
+        "author": "Kabir M.",
+        "rating": 2,
+        "body": "Battery degraded faster than expected - down to about 70% capacity after eight months of daily use."
+      },
+      {
+        "author": "Proma D.",
+        "rating": 4,
+        "body": "Fast charging is a lifesaver on busy days. Software updates have been consistent so far."
+      }
+    ]
+  },
+  {
+    "sku": "PHN-002",
+    "name": "Samsung Galaxy A55",
+    "category": "Smartphone",
+    "brand": "Samsung",
+    "price": 103000,
+    "discount_pct": 8,
+    "stock": 1,
+    "rating": 3.7,
+    "image_url": "/images/002-phone.jpg",
+    "specs": {
+      "cpu": "Exynos 1480",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "display_inch": 6.6,
+      "display_panel": "AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5000,
+      "main_camera_mp": 50,
+      "weight_g": 206
+    },
+    "description": "The Samsung Galaxy A55 pairs a Exynos 1480 chipset with 8GB RAM for smooth day-to-day performance. Its 6.6-inch 120Hz AMOLED display makes scrolling and gaming feel fluid, and the 50MP main camera handles everyday photography well in most lighting.",
+    "features": [
+      "120Hz AMOLED display for smoother scrolling and gaming",
+      "5000mAh battery for all-day use on a single charge",
+      "50MP main camera with night mode",
+      "128GB storage for apps, photos and offline media"
+    ],
+    "faq": [
+      {
+        "q": "Does it support fast charging?",
+        "a": "Yes, it supports fast wired charging; check the box contents as some regions ship the phone without a charging brick."
+      },
+      {
+        "q": "Is the battery good for heavy use?",
+        "a": "With 5000mAh, typical mixed use (calls, social media, some gaming) lasts a full day for most users."
+      },
+      {
+        "q": "Does it have expandable storage?",
+        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+      }
+    ],
+    "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
+    "reviews": [
+      {
+        "author": "Habib R.",
+        "rating": 5,
+        "body": "Camera quality is excellent in daylight and decent at night."
+      },
+      {
+        "author": "Emon T.",
+        "rating": 3,
+        "body": "Performance is smooth but it heats up a bit while gaming."
+      },
+      {
+        "author": "Sabrina Q.",
+        "rating": 4,
+        "body": "Battery easily lasts a full day with moderate use."
+      }
+    ]
+  },
+  {
+    "sku": "PHN-003",
+    "name": "Apple iPhone 15",
+    "category": "Smartphone",
+    "brand": "Apple",
+    "price": 166700,
+    "discount_pct": 0,
+    "stock": 5,
+    "rating": 4.5,
+    "image_url": "/images/003-phone.jpg",
+    "specs": {
+      "cpu": "Apple A16 Bionic",
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "display_inch": 6.1,
+      "display_panel": "AMOLED",
+      "refresh_hz": 60,
+      "battery_mah": 3349,
+      "main_camera_mp": 48,
+      "weight_g": 168
+    },
+    "description": "The Apple iPhone 15 pairs a Apple A16 Bionic chipset with 6GB RAM for smooth day-to-day performance. Its 6.1-inch 60Hz AMOLED display makes scrolling and gaming feel fluid, and the 48MP main camera handles everyday photography well in most lighting.",
+    "features": [
+      "60Hz AMOLED display for smoother scrolling and gaming",
+      "3349mAh battery for all-day use on a single charge",
+      "48MP main camera with night mode",
+      "128GB storage for apps, photos and offline media"
+    ],
+    "faq": [
+      {
+        "q": "Does it support fast charging?",
+        "a": "Yes, it supports fast wired charging; check the box contents as some regions ship the phone without a charging brick."
+      },
+      {
+        "q": "Is the battery good for heavy use?",
+        "a": "With 3349mAh, typical mixed use (calls, social media, some gaming) lasts a full day for most users."
+      },
+      {
+        "q": "Does it have expandable storage?",
+        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+      }
+    ],
+    "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
+    "reviews": [
+      {
+        "author": "Habib R.",
+        "rating": 5,
+        "body": "Camera quality is excellent in daylight and decent at night."
+      },
+      {
+        "author": "Sabrina Q.",
+        "rating": 4,
+        "body": "Battery easily lasts a full day with moderate use."
+      }
+    ]
+  },
+  {
+    "sku": "PHN-004",
+    "name": "Apple iPhone 15 Pro Max",
+    "category": "Smartphone",
+    "brand": "Apple",
+    "price": 162100,
+    "discount_pct": 0,
+    "stock": 16,
+    "rating": 4.2,
+    "image_url": "/images/004-phone.jpg",
+    "specs": {
+      "cpu": "Apple A17 Pro",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "display_inch": 6.7,
+      "display_panel": "AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 4441,
+      "main_camera_mp": 48,
+      "weight_g": 214
+    },
+    "description": "The Apple iPhone 15 Pro Max pairs a Apple A17 Pro chipset with 8GB RAM for smooth day-to-day performance. Its 6.7-inch 120Hz AMOLED display makes scrolling and gaming feel fluid, and the 48MP main camera handles everyday photography well in most lighting.",
+    "features": [
+      "120Hz AMOLED display for smoother scrolling and gaming",
+      "4441mAh battery for all-day use on a single charge",
+      "48MP main camera with night mode",
+      "256GB storage for apps, photos and offline media"
+    ],
+    "faq": [
+      {
+        "q": "Does it support fast charging?",
+        "a": "Yes, it supports fast wired charging; check the box contents as some regions ship the phone without a charging brick."
+      },
+      {
+        "q": "Is the battery good for heavy use?",
+        "a": "With 4441mAh, typical mixed use (calls, social media, some gaming) lasts a full day for most users."
+      },
+      {
+        "q": "Does it have expandable storage?",
+        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+      }
+    ],
+    "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
+    "reviews": [
+      {
+        "author": "Emon T.",
+        "rating": 3,
+        "body": "Performance is smooth but it heats up a bit while gaming."
+      },
+      {
+        "author": "Habib R.",
+        "rating": 5,
+        "body": "Camera quality is excellent in daylight and decent at night."
+      }
+    ]
+  },
+  {
+    "sku": "PHN-005",
+    "name": "Xiaomi Redmi Note 13 Pro",
+    "category": "Smartphone",
+    "brand": "Xiaomi",
+    "price": 99700,
+    "discount_pct": 8,
+    "stock": 23,
+    "rating": 4.1,
+    "image_url": "/images/005-phone.jpg",
+    "specs": {
+      "cpu": "Snapdragon 7s Gen 2",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "display_inch": 6.67,
+      "display_panel": "AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5100,
+      "main_camera_mp": 200,
+      "weight_g": 226
+    },
+    "description": "The Xiaomi Redmi Note 13 Pro pairs a Snapdragon 7s Gen 2 chipset with 8GB RAM for smooth day-to-day performance. Its 6.67-inch 120Hz AMOLED display makes scrolling and gaming feel fluid, and the 200MP main camera handles everyday photography well in most lighting.",
+    "features": [
+      "120Hz AMOLED display for smoother scrolling and gaming",
+      "5100mAh battery for all-day use on a single charge",
+      "200MP main camera with night mode",
+      "256GB storage for apps, photos and offline media"
+    ],
+    "faq": [
+      {
+        "q": "Does it support fast charging?",
+        "a": "Yes, it supports fast wired charging; check the box contents as some regions ship the phone without a charging brick."
+      },
+      {
+        "q": "Is the battery good for heavy use?",
+        "a": "With 5100mAh, typical mixed use (calls, social media, some gaming) lasts a full day for most users."
+      },
+      {
+        "q": "Does it have expandable storage?",
+        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+      }
+    ],
+    "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
+    "reviews": [
+      {
+        "author": "Habib R.",
+        "rating": 5,
+        "body": "Camera quality is excellent in daylight and decent at night."
+      },
+      {
+        "author": "Emon T.",
+        "rating": 3,
+        "body": "Performance is smooth but it heats up a bit while gaming."
+      },
+      {
+        "author": "Sabrina Q.",
+        "rating": 4,
+        "body": "Battery easily lasts a full day with moderate use."
+      }
+    ]
+  },
+  {
+    "sku": "PHN-006",
+    "name": "Xiaomi Poco X6",
+    "category": "Smartphone",
+    "brand": "Xiaomi",
+    "price": 34800,
+    "discount_pct": 5,
+    "stock": 1,
+    "rating": 4.3,
+    "image_url": "/images/006-phone.jpg",
+    "specs": {
+      "cpu": "Dimensity 8300 Ultra",
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "display_inch": 6.67,
+      "display_panel": "AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5100,
+      "main_camera_mp": 64,
+      "weight_g": 189
+    },
+    "description": "The Xiaomi Poco X6 pairs a Dimensity 8300 Ultra chipset with 12GB RAM for smooth day-to-day performance. Its 6.67-inch 120Hz AMOLED display makes scrolling and gaming feel fluid, and the 64MP main camera handles everyday photography well in most lighting.",
+    "features": [
+      "120Hz AMOLED display for smoother scrolling and gaming",
+      "5100mAh battery for all-day use on a single charge",
+      "64MP main camera with night mode",
+      "256GB storage for apps, photos and offline media"
+    ],
+    "faq": [
+      {
+        "q": "Does it support fast charging?",
+        "a": "Yes, it supports fast wired charging; check the box contents as some regions ship the phone without a charging brick."
+      },
+      {
+        "q": "Is the battery good for heavy use?",
+        "a": "With 5100mAh, typical mixed use (calls, social media, some gaming) lasts a full day for most users."
+      },
+      {
+        "q": "Does it have expandable storage?",
+        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+      }
+    ],
+    "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
+    "reviews": [
+      {
+        "author": "Habib R.",
+        "rating": 5,
+        "body": "Camera quality is excellent in daylight and decent at night."
+      },
+      {
+        "author": "Emon T.",
+        "rating": 3,
+        "body": "Performance is smooth but it heats up a bit while gaming."
+      }
+    ]
+  },
+  {
+    "sku": "PHN-007",
+    "name": "OnePlus Nord CE4",
+    "category": "Smartphone",
+    "brand": "OnePlus",
+    "price": 33400,
+    "discount_pct": 0,
+    "stock": 4,
+    "rating": 4.7,
+    "image_url": "/images/007-phone.jpg",
+    "specs": {
+      "cpu": "Snapdragon 7 Gen 3",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "display_inch": 6.7,
+      "display_panel": "AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5500,
+      "main_camera_mp": 50,
+      "weight_g": 202
+    },
+    "description": "The OnePlus Nord CE4 pairs a Snapdragon 7 Gen 3 chipset with 8GB RAM for smooth day-to-day performance. Its 6.7-inch 120Hz AMOLED display makes scrolling and gaming feel fluid, and the 50MP main camera handles everyday photography well in most lighting.",
+    "features": [
+      "120Hz AMOLED display for smoother scrolling and gaming",
+      "5500mAh battery for all-day use on a single charge",
+      "50MP main camera with night mode",
+      "128GB storage for apps, photos and offline media"
+    ],
+    "faq": [
+      {
+        "q": "Does it support fast charging?",
+        "a": "Yes, it supports fast wired charging; check the box contents as some regions ship the phone without a charging brick."
+      },
+      {
+        "q": "Is the battery good for heavy use?",
+        "a": "With 5500mAh, typical mixed use (calls, social media, some gaming) lasts a full day for most users."
+      },
+      {
+        "q": "Does it have expandable storage?",
+        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+      }
+    ],
+    "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
+    "reviews": [
+      {
+        "author": "Emon T.",
+        "rating": 3,
+        "body": "Performance is smooth but it heats up a bit while gaming."
+      },
+      {
+        "author": "Habib R.",
+        "rating": 5,
+        "body": "Camera quality is excellent in daylight and decent at night."
+      }
+    ]
+  },
+  {
+    "sku": "PHN-008",
+    "name": "OnePlus 12",
+    "category": "Smartphone",
+    "brand": "OnePlus",
+    "price": 91000,
+    "discount_pct": 8,
+    "stock": 13,
+    "rating": 4.2,
+    "image_url": "/images/008-phone.jpg",
+    "specs": {
+      "cpu": "Snapdragon 8 Gen 3",
+      "ram_gb": 16,
+      "storage_gb": 256,
+      "display_inch": 6.82,
+      "display_panel": "AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5400,
+      "main_camera_mp": 50,
+      "weight_g": 220
+    },
+    "description": "The OnePlus 12 pairs a Snapdragon 8 Gen 3 chipset with 16GB RAM for smooth day-to-day performance. Its 6.82-inch 120Hz AMOLED display makes scrolling and gaming feel fluid, and the 50MP main camera handles everyday photography well in most lighting.",
+    "features": [
+      "120Hz AMOLED display for smoother scrolling and gaming",
+      "5400mAh battery for all-day use on a single charge",
+      "50MP main camera with night mode",
+      "256GB storage for apps, photos and offline media"
+    ],
+    "faq": [
+      {
+        "q": "Does it support fast charging?",
+        "a": "Yes, it supports fast wired charging; check the box contents as some regions ship the phone without a charging brick."
+      },
+      {
+        "q": "Is the battery good for heavy use?",
+        "a": "With 5400mAh, typical mixed use (calls, social media, some gaming) lasts a full day for most users."
+      },
+      {
+        "q": "Does it have expandable storage?",
+        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+      }
+    ],
+    "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
+    "reviews": [
+      {
+        "author": "Sabrina Q.",
+        "rating": 4,
+        "body": "Battery easily lasts a full day with moderate use."
+      },
+      {
+        "author": "Emon T.",
+        "rating": 3,
+        "body": "Performance is smooth but it heats up a bit while gaming."
+      }
+    ]
+  },
+  {
+    "sku": "PHN-009",
+    "name": "Realme 12 Pro+",
+    "category": "Smartphone",
+    "brand": "Realme",
+    "price": 67900,
+    "discount_pct": 0,
+    "stock": 6,
+    "rating": 4.4,
+    "image_url": "/images/009-phone.jpg",
+    "specs": {
+      "cpu": "Snapdragon 7s Gen 2",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "display_inch": 6.7,
+      "display_panel": "AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5000,
+      "main_camera_mp": 50,
+      "weight_g": 205
+    },
+    "description": "The Realme 12 Pro+ pairs a Snapdragon 7s Gen 2 chipset with 8GB RAM for smooth day-to-day performance. Its 6.7-inch 120Hz AMOLED display makes scrolling and gaming feel fluid, and the 50MP main camera handles everyday photography well in most lighting.",
+    "features": [
+      "120Hz AMOLED display for smoother scrolling and gaming",
+      "5000mAh battery for all-day use on a single charge",
+      "50MP main camera with night mode",
+      "256GB storage for apps, photos and offline media"
+    ],
+    "faq": [
+      {
+        "q": "Does it support fast charging?",
+        "a": "Yes, it supports fast wired charging; check the box contents as some regions ship the phone without a charging brick."
+      },
+      {
+        "q": "Is the battery good for heavy use?",
+        "a": "With 5000mAh, typical mixed use (calls, social media, some gaming) lasts a full day for most users."
+      },
+      {
+        "q": "Does it have expandable storage?",
+        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+      }
+    ],
+    "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
+    "reviews": [
+      {
+        "author": "Sabrina Q.",
+        "rating": 4,
+        "body": "Battery easily lasts a full day with moderate use."
+      },
+      {
+        "author": "Emon T.",
+        "rating": 3,
+        "body": "Performance is smooth but it heats up a bit while gaming."
+      },
+      {
+        "author": "Habib R.",
+        "rating": 5,
+        "body": "Camera quality is excellent in daylight and decent at night."
+      }
+    ]
+  },
+  {
+    "sku": "PHN-010",
+    "name": "Vivo V30",
+    "category": "Smartphone",
+    "brand": "Vivo",
+    "price": 43800,
+    "discount_pct": 0,
+    "stock": 25,
+    "rating": 4.5,
+    "image_url": "/images/010-phone.jpg",
+    "specs": {
+      "cpu": "Snapdragon 7 Gen 3",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "display_inch": 6.78,
+      "display_panel": "AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5500,
+      "main_camera_mp": 50,
+      "weight_g": 173
+    },
+    "description": "The Vivo V30 pairs a Snapdragon 7 Gen 3 chipset with 8GB RAM for smooth day-to-day performance. Its 6.78-inch 120Hz AMOLED display makes scrolling and gaming feel fluid, and the 50MP main camera handles everyday photography well in most lighting.",
+    "features": [
+      "120Hz AMOLED display for smoother scrolling and gaming",
+      "5500mAh battery for all-day use on a single charge",
+      "50MP main camera with night mode",
+      "256GB storage for apps, photos and offline media"
+    ],
+    "faq": [
+      {
+        "q": "Does it support fast charging?",
+        "a": "Yes, it supports fast wired charging; check the box contents as some regions ship the phone without a charging brick."
+      },
+      {
+        "q": "Is the battery good for heavy use?",
+        "a": "With 5500mAh, typical mixed use (calls, social media, some gaming) lasts a full day for most users."
+      },
+      {
+        "q": "Does it have expandable storage?",
+        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+      }
+    ],
+    "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
+    "reviews": [
+      {
+        "author": "Habib R.",
+        "rating": 5,
+        "body": "Camera quality is excellent in daylight and decent at night."
+      },
+      {
+        "author": "Emon T.",
+        "rating": 3,
+        "body": "Performance is smooth but it heats up a bit while gaming."
+      }
+    ]
+  },
+  {
+    "sku": "PHN-011",
+    "name": "Google Pixel 8",
+    "category": "Smartphone",
+    "brand": "Google",
+    "price": 158600,
+    "discount_pct": 8,
+    "stock": 8,
+    "rating": 4.1,
+    "image_url": "/images/011-phone.jpg",
+    "specs": {
+      "cpu": "Google Tensor G3",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "display_inch": 6.2,
+      "display_panel": "AMOLED",
+      "refresh_hz": 90,
+      "battery_mah": 4575,
+      "main_camera_mp": 50,
+      "weight_g": 195
+    },
+    "description": "The Google Pixel 8 pairs a Google Tensor G3 chipset with 8GB RAM for smooth day-to-day performance. Its 6.2-inch 90Hz AMOLED display makes scrolling and gaming feel fluid, and the 50MP main camera handles everyday photography well in most lighting.",
+    "features": [
+      "90Hz AMOLED display for smoother scrolling and gaming",
+      "4575mAh battery for all-day use on a single charge",
+      "50MP main camera with night mode",
+      "128GB storage for apps, photos and offline media"
+    ],
+    "faq": [
+      {
+        "q": "Does it support fast charging?",
+        "a": "Yes, it supports fast wired charging; check the box contents as some regions ship the phone without a charging brick."
+      },
+      {
+        "q": "Is the battery good for heavy use?",
+        "a": "With 4575mAh, typical mixed use (calls, social media, some gaming) lasts a full day for most users."
+      },
+      {
+        "q": "Does it have expandable storage?",
+        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+      }
+    ],
+    "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
+    "reviews": [
+      {
+        "author": "Habib R.",
+        "rating": 5,
+        "body": "Camera quality is excellent in daylight and decent at night."
+      },
+      {
+        "author": "Emon T.",
+        "rating": 3,
+        "body": "Performance is smooth but it heats up a bit while gaming."
+      },
+      {
+        "author": "Sabrina Q.",
+        "rating": 4,
+        "body": "Battery easily lasts a full day with moderate use."
+      }
+    ]
+  },
+  {
+    "sku": "PHN-012",
+    "name": "Nothing Phone (2a)",
+    "category": "Smartphone",
+    "brand": "Nothing",
+    "price": 162300,
+    "discount_pct": 0,
+    "stock": 3,
+    "rating": 4.4,
+    "image_url": "/images/012-phone.jpg",
+    "specs": {
+      "cpu": "Dimensity 7200 Pro",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "display_inch": 6.7,
+      "display_panel": "AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 5000,
+      "main_camera_mp": 50,
+      "weight_g": 229
+    },
+    "description": "The Nothing Phone (2a) pairs a Dimensity 7200 Pro chipset with 8GB RAM for smooth day-to-day performance. Its 6.7-inch 120Hz AMOLED display makes scrolling and gaming feel fluid, and the 50MP main camera handles everyday photography well in most lighting.",
+    "features": [
+      "120Hz AMOLED display for smoother scrolling and gaming",
+      "5000mAh battery for all-day use on a single charge",
+      "50MP main camera with night mode",
+      "128GB storage for apps, photos and offline media"
+    ],
+    "faq": [
+      {
+        "q": "Does it support fast charging?",
+        "a": "Yes, it supports fast wired charging; check the box contents as some regions ship the phone without a charging brick."
+      },
+      {
+        "q": "Is the battery good for heavy use?",
+        "a": "With 5000mAh, typical mixed use (calls, social media, some gaming) lasts a full day for most users."
+      },
+      {
+        "q": "Does it have expandable storage?",
+        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+      }
+    ],
+    "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
+    "reviews": [
+      {
+        "author": "Habib R.",
+        "rating": 5,
+        "body": "Camera quality is excellent in daylight and decent at night."
+      },
+      {
+        "author": "Emon T.",
+        "rating": 3,
+        "body": "Performance is smooth but it heats up a bit while gaming."
+      }
+    ]
+  },
+  {
+    "sku": "PHN-013",
+    "name": "Samsung Galaxy Z Flip6",
+    "category": "Smartphone",
+    "brand": "Samsung",
+    "price": 61600,
+    "discount_pct": 8,
+    "stock": 31,
+    "rating": 4.2,
+    "image_url": "/images/013-phone.jpg",
+    "specs": {
+      "cpu": "Snapdragon 8 Gen 3",
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "display_inch": 6.7,
+      "display_panel": "AMOLED",
+      "refresh_hz": 120,
+      "battery_mah": 4000,
+      "main_camera_mp": 50,
+      "weight_g": 211
+    },
+    "description": "The Samsung Galaxy Z Flip6 pairs a Snapdragon 8 Gen 3 chipset with 12GB RAM for smooth day-to-day performance. Its 6.7-inch 120Hz AMOLED display makes scrolling and gaming feel fluid, and the 50MP main camera handles everyday photography well in most lighting.",
+    "features": [
+      "120Hz AMOLED display for smoother scrolling and gaming",
+      "4000mAh battery for all-day use on a single charge",
+      "50MP main camera with night mode",
+      "256GB storage for apps, photos and offline media"
+    ],
+    "faq": [
+      {
+        "q": "Does it support fast charging?",
+        "a": "Yes, it supports fast wired charging; check the box contents as some regions ship the phone without a charging brick."
+      },
+      {
+        "q": "Is the battery good for heavy use?",
+        "a": "With 4000mAh, typical mixed use (calls, social media, some gaming) lasts a full day for most users."
+      },
+      {
+        "q": "Does it have expandable storage?",
+        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+      }
+    ],
+    "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
+    "reviews": [
+      {
+        "author": "Habib R.",
+        "rating": 5,
+        "body": "Camera quality is excellent in daylight and decent at night."
+      },
+      {
+        "author": "Sabrina Q.",
+        "rating": 4,
+        "body": "Battery easily lasts a full day with moderate use."
+      }
+    ]
+  },
+  {
+    "sku": "PHN-014",
+    "name": "Infinix Zero 30",
+    "category": "Smartphone",
+    "brand": "Infinix",
+    "price": 18600,
+    "discount_pct": 8,
+    "stock": 16,
+    "rating": 4.7,
+    "image_url": "/images/014-phone.jpg",
+    "specs": {
+      "cpu": "Dimensity 8020",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "display_inch": 6.78,
+      "display_panel": "AMOLED",
+      "refresh_hz": 144,
+      "battery_mah": 5000,
+      "main_camera_mp": 108,
+      "weight_g": 218
+    },
+    "description": "The Infinix Zero 30 pairs a Dimensity 8020 chipset with 8GB RAM for smooth day-to-day performance. Its 6.78-inch 144Hz AMOLED display makes scrolling and gaming feel fluid, and the 108MP main camera handles everyday photography well in most lighting.",
+    "features": [
+      "144Hz AMOLED display for smoother scrolling and gaming",
+      "5000mAh battery for all-day use on a single charge",
+      "108MP main camera with night mode",
+      "256GB storage for apps, photos and offline media"
+    ],
+    "faq": [
+      {
+        "q": "Does it support fast charging?",
+        "a": "Yes, it supports fast wired charging; check the box contents as some regions ship the phone without a charging brick."
+      },
+      {
+        "q": "Is the battery good for heavy use?",
+        "a": "With 5000mAh, typical mixed use (calls, social media, some gaming) lasts a full day for most users."
+      },
+      {
+        "q": "Does it have expandable storage?",
+        "a": "No microSD slot on this model — choose the storage tier you need at purchase time."
+      }
+    ],
+    "warranty": "One year manufacturer warranty on the device, six months on in-box accessories.",
+    "reviews": [
+      {
+        "author": "Sabrina Q.",
+        "rating": 4,
+        "body": "Battery easily lasts a full day with moderate use."
+      },
+      {
+        "author": "Emon T.",
+        "rating": 3,
+        "body": "Performance is smooth but it heats up a bit while gaming."
+      },
+      {
+        "author": "Habib R.",
+        "rating": 5,
+        "body": "Camera quality is excellent in daylight and decent at night."
+      }
+    ]
+  },
+  {
+    "sku": "SHO-001",
+    "name": "Nike Air Zoom Pegasus 40",
+    "category": "Running Shoe",
+    "brand": "Nike",
+    "price": 14200,
+    "discount_pct": 10,
+    "stock": 13,
+    "rating": 4.9,
+    "image_url": "/images/001-shoe.jpg",
+    "specs": {
+      "weight_g": 260,
+      "cushioning": "neutral cushioned",
+      "terrain": "Road",
+      "drop_mm": 4,
+      "upper_material": "Flyknit"
+    },
+    "description": "The Nike Air Zoom Pegasus 40 is a neutral cushioned running shoe built for road running. At 260g it stays light enough for daily training while still protecting your legs on longer runs.",
+    "features": [
+      "Neutral cushioned midsole tuned for road running",
+      "Lightweight 260g construction",
+      "Breathable engineered mesh upper",
+      "Durable rubber outsole with multi-surface traction"
+    ],
+    "faq": [
+      {
+        "q": "Is this shoe good for beginners?",
+        "a": "Yes, the cushioning is forgiving enough for new runners building up weekly mileage."
+      },
+      {
+        "q": "Can I use this for daily training?",
+        "a": "Yes."
+      },
+      {
+        "q": "Does it run true to size?",
+        "a": "Most reviewers find it true to size; if you have wide feet, consider going half a size up."
+      }
+    ],
+    "warranty": "Six months warranty against manufacturing defects in materials and workmanship.",
+    "reviews": [
+      {
+        "author": "Rumana K.",
+        "rating": 5,
+        "body": "Cushioning feels great on long runs, no knee soreness afterward."
+      },
+      {
+        "author": "Tania W.",
+        "rating": 4,
+        "body": "Good grip on wet pavement, breathable upper keeps feet cool."
+      },
+      {
+        "author": "Fahim B.",
+        "rating": 4,
+        "body": "Comfortable out of the box, no break-in period needed."
+      }
+    ]
+  },
+  {
+    "sku": "SHO-002",
+    "name": "Nike Invincible 3",
+    "category": "Running Shoe",
+    "brand": "Nike",
+    "price": 24500,
+    "discount_pct": 20,
+    "stock": 10,
+    "rating": 3.9,
+    "image_url": "/images/002-shoe.jpg",
+    "specs": {
+      "weight_g": 300,
+      "cushioning": "max cushioned",
+      "terrain": "Road",
+      "drop_mm": 4,
+      "upper_material": "Engineered mesh"
+    },
+    "description": "The Nike Invincible 3 is a max cushioned running shoe built for road running. At 300g it stays light enough for daily training while still protecting your legs on longer runs.",
+    "features": [
+      "Max cushioned midsole tuned for road running",
+      "Lightweight 300g construction",
+      "Breathable engineered mesh upper",
+      "Durable rubber outsole with multi-surface traction"
+    ],
+    "faq": [
+      {
+        "q": "Is this shoe good for beginners?",
+        "a": "Yes, the cushioning is forgiving enough for new runners building up weekly mileage."
+      },
+      {
+        "q": "Can I use this for daily training?",
+        "a": "Yes."
+      },
+      {
+        "q": "Does it run true to size?",
+        "a": "Most reviewers find it true to size; if you have wide feet, consider going half a size up."
+      }
+    ],
+    "warranty": "Six months warranty against manufacturing defects in materials and workmanship.",
+    "reviews": [
+      {
+        "author": "Tania W.",
+        "rating": 4,
+        "body": "Good grip on wet pavement, breathable upper keeps feet cool."
+      },
+      {
+        "author": "Rumana K.",
+        "rating": 5,
+        "body": "Cushioning feels great on long runs, no knee soreness afterward."
+      }
+    ]
+  },
+  {
+    "sku": "SHO-003",
+    "name": "Adidas Ultraboost Light",
+    "category": "Running Shoe",
+    "brand": "Adidas",
+    "price": 15700,
+    "discount_pct": 15,
+    "stock": 7,
+    "rating": 4.8,
+    "image_url": "/images/003-shoe.jpg",
+    "specs": {
+      "weight_g": 290,
+      "cushioning": "neutral cushioned",
+      "terrain": "Road",
+      "drop_mm": 6,
+      "upper_material": "Flyknit"
+    },
+    "description": "The Adidas Ultraboost Light is a neutral cushioned running shoe built for road running. At 290g it stays light enough for daily training while still protecting your legs on longer runs.",
+    "features": [
+      "Neutral cushioned midsole tuned for road running",
+      "Lightweight 290g construction",
+      "Breathable engineered mesh upper",
+      "Durable rubber outsole with multi-surface traction"
+    ],
+    "faq": [
+      {
+        "q": "Is this shoe good for beginners?",
+        "a": "Yes, the cushioning is forgiving enough for new runners building up weekly mileage."
+      },
+      {
+        "q": "Can I use this for daily training?",
+        "a": "Yes."
+      },
+      {
+        "q": "Does it run true to size?",
+        "a": "Most reviewers find it true to size; if you have wide feet, consider going half a size up."
+      }
+    ],
+    "warranty": "Six months warranty against manufacturing defects in materials and workmanship.",
+    "reviews": [
+      {
+        "author": "Tania W.",
+        "rating": 4,
+        "body": "Good grip on wet pavement, breathable upper keeps feet cool."
+      },
+      {
+        "author": "Rumana K.",
+        "rating": 5,
+        "body": "Cushioning feels great on long runs, no knee soreness afterward."
+      }
+    ]
+  },
+  {
+    "sku": "SHO-004",
+    "name": "Adidas Adizero Adios Pro 3",
+    "category": "Running Shoe",
+    "brand": "Adidas",
+    "price": 21700,
+    "discount_pct": 20,
+    "stock": 36,
+    "rating": 4.4,
+    "image_url": "/images/004-shoe.jpg",
+    "specs": {
+      "weight_g": 190,
+      "cushioning": "carbon-plated racing",
+      "terrain": "Race",
+      "drop_mm": 8,
+      "upper_material": "Engineered mesh"
+    },
+    "description": "The Adidas Adizero Adios Pro 3 is a carbon-plated racing running shoe built for race running. At 190g it stays light enough for daily training while still protecting your legs on longer runs.",
+    "features": [
+      "Carbon-plated racing midsole tuned for race running",
+      "Lightweight 190g construction",
+      "Breathable engineered mesh upper",
+      "Durable rubber outsole with multi-surface traction"
+    ],
+    "faq": [
+      {
+        "q": "Is this shoe good for beginners?",
+        "a": "It is better suited to experienced runners chasing race-day speed rather than first-time runners."
+      },
+      {
+        "q": "Can I use this for daily training?",
+        "a": "It is best reserved for races or speed workouts, not daily mileage."
+      },
+      {
+        "q": "Does it run true to size?",
+        "a": "Most reviewers find it true to size; if you have wide feet, consider going half a size up."
+      }
+    ],
+    "warranty": "Six months warranty against manufacturing defects in materials and workmanship.",
+    "reviews": [
+      {
+        "author": "Rumana K.",
+        "rating": 5,
+        "body": "Cushioning feels great on long runs, no knee soreness afterward."
+      },
+      {
+        "author": "Fahim B.",
+        "rating": 4,
+        "body": "Comfortable out of the box, no break-in period needed."
+      },
+      {
+        "author": "Tania W.",
+        "rating": 4,
+        "body": "Good grip on wet pavement, breathable upper keeps feet cool."
+      }
+    ]
+  },
+  {
+    "sku": "SHO-005",
+    "name": "Asics Gel-Kayano 30",
+    "category": "Running Shoe",
+    "brand": "Asics",
+    "price": 12300,
+    "discount_pct": 10,
+    "stock": 29,
+    "rating": 4.1,
+    "image_url": "/images/005-shoe.jpg",
+    "specs": {
+      "weight_g": 310,
+      "cushioning": "stability",
+      "terrain": "Road",
+      "drop_mm": 4,
+      "upper_material": "Engineered mesh"
+    },
+    "description": "The Asics Gel-Kayano 30 is a stability running shoe built for road running. At 310g it stays light enough for daily training while still protecting your legs on longer runs.",
+    "features": [
+      "Stability midsole tuned for road running",
+      "Lightweight 310g construction",
+      "Breathable engineered mesh upper",
+      "Durable rubber outsole with multi-surface traction"
+    ],
+    "faq": [
+      {
+        "q": "Is this shoe good for beginners?",
+        "a": "Yes, the cushioning is forgiving enough for new runners building up weekly mileage."
+      },
+      {
+        "q": "Can I use this for daily training?",
+        "a": "Yes."
+      },
+      {
+        "q": "Does it run true to size?",
+        "a": "Most reviewers find it true to size; if you have wide feet, consider going half a size up."
+      }
+    ],
+    "warranty": "Six months warranty against manufacturing defects in materials and workmanship.",
+    "reviews": [
+      {
+        "author": "Tania W.",
+        "rating": 4,
+        "body": "Good grip on wet pavement, breathable upper keeps feet cool."
+      },
+      {
+        "author": "Rumana K.",
+        "rating": 5,
+        "body": "Cushioning feels great on long runs, no knee soreness afterward."
+      },
+      {
+        "author": "Fahim B.",
+        "rating": 4,
+        "body": "Comfortable out of the box, no break-in period needed."
+      }
+    ]
+  },
+  {
+    "sku": "SHO-006",
+    "name": "Asics Gel-Nimbus 26",
+    "category": "Running Shoe",
+    "brand": "Asics",
+    "price": 25600,
+    "discount_pct": 0,
+    "stock": 32,
+    "rating": 4.1,
+    "image_url": "/images/006-shoe.jpg",
+    "specs": {
+      "weight_g": 300,
+      "cushioning": "max cushioned",
+      "terrain": "Road",
+      "drop_mm": 8,
+      "upper_material": "Engineered mesh"
+    },
+    "description": "The Asics Gel-Nimbus 26 is a max cushioned running shoe built for road running. At 300g it stays light enough for daily training while still protecting your legs on longer runs.",
+    "features": [
+      "Max cushioned midsole tuned for road running",
+      "Lightweight 300g construction",
+      "Breathable engineered mesh upper",
+      "Durable rubber outsole with multi-surface traction"
+    ],
+    "faq": [
+      {
+        "q": "Is this shoe good for beginners?",
+        "a": "Yes, the cushioning is forgiving enough for new runners building up weekly mileage."
+      },
+      {
+        "q": "Can I use this for daily training?",
+        "a": "Yes."
+      },
+      {
+        "q": "Does it run true to size?",
+        "a": "Most reviewers find it true to size; if you have wide feet, consider going half a size up."
+      }
+    ],
+    "warranty": "Six months warranty against manufacturing defects in materials and workmanship.",
+    "reviews": [
+      {
+        "author": "Fahim B.",
+        "rating": 4,
+        "body": "Comfortable out of the box, no break-in period needed."
+      },
+      {
+        "author": "Tania W.",
+        "rating": 4,
+        "body": "Good grip on wet pavement, breathable upper keeps feet cool."
+      }
+    ]
+  },
+  {
+    "sku": "SHO-007",
+    "name": "Brooks Ghost 16",
+    "category": "Running Shoe",
+    "brand": "Brooks",
+    "price": 13200,
+    "discount_pct": 15,
+    "stock": 34,
+    "rating": 4.6,
+    "image_url": "/images/007-shoe.jpg",
+    "specs": {
+      "weight_g": 280,
+      "cushioning": "neutral cushioned",
+      "terrain": "Road",
+      "drop_mm": 4,
+      "upper_material": "Flyknit"
+    },
+    "description": "The Brooks Ghost 16 is a neutral cushioned running shoe built for road running. At 280g it stays light enough for daily training while still protecting your legs on longer runs.",
+    "features": [
+      "Neutral cushioned midsole tuned for road running",
+      "Lightweight 280g construction",
+      "Breathable engineered mesh upper",
+      "Durable rubber outsole with multi-surface traction"
+    ],
+    "faq": [
+      {
+        "q": "Is this shoe good for beginners?",
+        "a": "Yes, the cushioning is forgiving enough for new runners building up weekly mileage."
+      },
+      {
+        "q": "Can I use this for daily training?",
+        "a": "Yes."
+      },
+      {
+        "q": "Does it run true to size?",
+        "a": "Most reviewers find it true to size; if you have wide feet, consider going half a size up."
+      }
+    ],
+    "warranty": "Six months warranty against manufacturing defects in materials and workmanship.",
+    "reviews": [
+      {
+        "author": "Tania W.",
+        "rating": 4,
+        "body": "Good grip on wet pavement, breathable upper keeps feet cool."
+      },
+      {
+        "author": "Rumana K.",
+        "rating": 5,
+        "body": "Cushioning feels great on long runs, no knee soreness afterward."
+      },
+      {
+        "author": "Fahim B.",
+        "rating": 4,
+        "body": "Comfortable out of the box, no break-in period needed."
+      }
+    ]
+  },
+  {
+    "sku": "SHO-008",
+    "name": "Brooks Adrenaline GTS 23",
+    "category": "Running Shoe",
+    "brand": "Brooks",
+    "price": 16700,
+    "discount_pct": 0,
+    "stock": 6,
+    "rating": 4.6,
+    "image_url": "/images/008-shoe.jpg",
+    "specs": {
+      "weight_g": 290,
+      "cushioning": "stability",
+      "terrain": "Road",
+      "drop_mm": 6,
+      "upper_material": "Knit mesh"
+    },
+    "description": "The Brooks Adrenaline GTS 23 is a stability running shoe built for road running. At 290g it stays light enough for daily training while still protecting your legs on longer runs.",
+    "features": [
+      "Stability midsole tuned for road running",
+      "Lightweight 290g construction",
+      "Breathable engineered mesh upper",
+      "Durable rubber outsole with multi-surface traction"
+    ],
+    "faq": [
+      {
+        "q": "Is this shoe good for beginners?",
+        "a": "Yes, the cushioning is forgiving enough for new runners building up weekly mileage."
+      },
+      {
+        "q": "Can I use this for daily training?",
+        "a": "Yes."
+      },
+      {
+        "q": "Does it run true to size?",
+        "a": "Most reviewers find it true to size; if you have wide feet, consider going half a size up."
+      }
+    ],
+    "warranty": "Six months warranty against manufacturing defects in materials and workmanship.",
+    "reviews": [
+      {
+        "author": "Tania W.",
+        "rating": 4,
+        "body": "Good grip on wet pavement, breathable upper keeps feet cool."
+      },
+      {
+        "author": "Rumana K.",
+        "rating": 5,
+        "body": "Cushioning feels great on long runs, no knee soreness afterward."
+      },
+      {
+        "author": "Fahim B.",
+        "rating": 4,
+        "body": "Comfortable out of the box, no break-in period needed."
+      }
+    ]
+  },
+  {
+    "sku": "SHO-009",
+    "name": "New Balance Fresh Foam X 1080v13",
+    "category": "Running Shoe",
+    "brand": "New Balance",
+    "price": 14700,
+    "discount_pct": 10,
+    "stock": 32,
+    "rating": 4.3,
+    "image_url": "/images/009-shoe.jpg",
+    "specs": {
+      "weight_g": 290,
+      "cushioning": "neutral cushioned",
+      "terrain": "Road",
+      "drop_mm": 4,
+      "upper_material": "Engineered mesh"
+    },
+    "description": "The New Balance Fresh Foam X 1080v13 is a neutral cushioned running shoe built for road running. At 290g it stays light enough for daily training while still protecting your legs on longer runs.",
+    "features": [
+      "Neutral cushioned midsole tuned for road running",
+      "Lightweight 290g construction",
+      "Breathable engineered mesh upper",
+      "Durable rubber outsole with multi-surface traction"
+    ],
+    "faq": [
+      {
+        "q": "Is this shoe good for beginners?",
+        "a": "Yes, the cushioning is forgiving enough for new runners building up weekly mileage."
+      },
+      {
+        "q": "Can I use this for daily training?",
+        "a": "Yes."
+      },
+      {
+        "q": "Does it run true to size?",
+        "a": "Most reviewers find it true to size; if you have wide feet, consider going half a size up."
+      }
+    ],
+    "warranty": "Six months warranty against manufacturing defects in materials and workmanship.",
+    "reviews": [
+      {
+        "author": "Fahim B.",
+        "rating": 4,
+        "body": "Comfortable out of the box, no break-in period needed."
+      },
+      {
+        "author": "Rumana K.",
+        "rating": 5,
+        "body": "Cushioning feels great on long runs, no knee soreness afterward."
+      },
+      {
+        "author": "Tania W.",
+        "rating": 4,
+        "body": "Good grip on wet pavement, breathable upper keeps feet cool."
+      }
+    ]
+  },
+  {
+    "sku": "SHO-010",
+    "name": "Hoka Clifton 9",
+    "category": "Running Shoe",
+    "brand": "Hoka",
+    "price": 18900,
+    "discount_pct": 0,
+    "stock": 40,
+    "rating": 4.9,
+    "image_url": "/images/010-shoe.jpg",
+    "specs": {
+      "weight_g": 270,
+      "cushioning": "max cushioned",
+      "terrain": "Road",
+      "drop_mm": 6,
+      "upper_material": "Flyknit"
+    },
+    "description": "The Hoka Clifton 9 is a max cushioned running shoe built for road running. At 270g it stays light enough for daily training while still protecting your legs on longer runs.",
+    "features": [
+      "Max cushioned midsole tuned for road running",
+      "Lightweight 270g construction",
+      "Breathable engineered mesh upper",
+      "Durable rubber outsole with multi-surface traction"
+    ],
+    "faq": [
+      {
+        "q": "Is this shoe good for beginners?",
+        "a": "Yes, the cushioning is forgiving enough for new runners building up weekly mileage."
+      },
+      {
+        "q": "Can I use this for daily training?",
+        "a": "Yes."
+      },
+      {
+        "q": "Does it run true to size?",
+        "a": "Most reviewers find it true to size; if you have wide feet, consider going half a size up."
+      }
+    ],
+    "warranty": "Six months warranty against manufacturing defects in materials and workmanship.",
+    "reviews": [
+      {
+        "author": "Tania W.",
+        "rating": 4,
+        "body": "Good grip on wet pavement, breathable upper keeps feet cool."
+      },
+      {
+        "author": "Fahim B.",
+        "rating": 4,
+        "body": "Comfortable out of the box, no break-in period needed."
+      },
+      {
+        "author": "Rumana K.",
+        "rating": 5,
+        "body": "Cushioning feels great on long runs, no knee soreness afterward."
+      }
+    ]
+  },
+  {
+    "sku": "SHO-011",
+    "name": "Hoka Speedgoat 5",
+    "category": "Running Shoe",
+    "brand": "Hoka",
+    "price": 11700,
+    "discount_pct": 0,
+    "stock": 44,
+    "rating": 4.8,
+    "image_url": "/images/011-shoe.jpg",
+    "specs": {
+      "weight_g": 290,
+      "cushioning": "trail",
+      "terrain": "Trail",
+      "drop_mm": 4,
+      "upper_material": "Knit mesh"
+    },
+    "description": "The Hoka Speedgoat 5 is a trail running shoe built for trail running. At 290g it stays light enough for daily training while still protecting your legs on longer runs.",
+    "features": [
+      "Trail midsole tuned for trail running",
+      "Lightweight 290g construction",
+      "Breathable engineered mesh upper",
+      "Durable rubber outsole with multi-surface traction"
+    ],
+    "faq": [
+      {
+        "q": "Is this shoe good for beginners?",
+        "a": "Yes, the cushioning is forgiving enough for new runners building up weekly mileage."
+      },
+      {
+        "q": "Can I use this for daily training?",
+        "a": "It is best reserved for races or speed workouts, not daily mileage."
+      },
+      {
+        "q": "Does it run true to size?",
+        "a": "Most reviewers find it true to size; if you have wide feet, consider going half a size up."
+      }
+    ],
+    "warranty": "Six months warranty against manufacturing defects in materials and workmanship.",
+    "reviews": [
+      {
+        "author": "Fahim B.",
+        "rating": 4,
+        "body": "Comfortable out of the box, no break-in period needed."
+      },
+      {
+        "author": "Rumana K.",
+        "rating": 5,
+        "body": "Cushioning feels great on long runs, no knee soreness afterward."
+      }
+    ]
+  },
+  {
+    "sku": "SHO-012",
+    "name": "Saucony Endorphin Speed 4",
+    "category": "Running Shoe",
+    "brand": "Saucony",
+    "price": 9400,
+    "discount_pct": 10,
+    "stock": 23,
+    "rating": 4.8,
+    "image_url": "/images/012-shoe.jpg",
+    "specs": {
+      "weight_g": 250,
+      "cushioning": "carbon-plated tempo",
+      "terrain": "Race",
+      "drop_mm": 4,
+      "upper_material": "Knit mesh"
+    },
+    "description": "The Saucony Endorphin Speed 4 is a carbon-plated tempo running shoe built for race running. At 250g it stays light enough for daily training while still protecting your legs on longer runs.",
+    "features": [
+      "Carbon-plated tempo midsole tuned for race running",
+      "Lightweight 250g construction",
+      "Breathable engineered mesh upper",
+      "Durable rubber outsole with multi-surface traction"
+    ],
+    "faq": [
+      {
+        "q": "Is this shoe good for beginners?",
+        "a": "It is better suited to experienced runners chasing race-day speed rather than first-time runners."
+      },
+      {
+        "q": "Can I use this for daily training?",
+        "a": "It is best reserved for races or speed workouts, not daily mileage."
+      },
+      {
+        "q": "Does it run true to size?",
+        "a": "Most reviewers find it true to size; if you have wide feet, consider going half a size up."
+      }
+    ],
+    "warranty": "Six months warranty against manufacturing defects in materials and workmanship.",
+    "reviews": [
+      {
+        "author": "Tania W.",
+        "rating": 4,
+        "body": "Good grip on wet pavement, breathable upper keeps feet cool."
+      },
+      {
+        "author": "Rumana K.",
+        "rating": 5,
+        "body": "Cushioning feels great on long runs, no knee soreness afterward."
+      }
+    ]
+  },
+  {
+    "sku": "HDP-001",
+    "name": "Sony WH-1000XM5",
+    "category": "Headphone",
+    "brand": "Sony",
+    "price": 9200,
+    "discount_pct": 10,
+    "stock": 49,
+    "rating": 4.4,
+    "image_url": "/images/001-headphone.jpg",
+    "specs": {
+      "form_factor": "over-ear",
+      "noise_cancellation": true,
+      "battery_hours": 30,
+      "bluetooth_version": "5.3",
+      "weight_g": 250
+    },
+    "description": "The Sony WH-1000XM5 is a over-ear pair of headphones with active noise cancellation, rated for about 30 hours of playback on a single charge.",
+    "features": [
+      "Active noise cancellation for focus in loud environments",
+      "Up to 30 hours of battery life per charge",
+      "Quick-charge support: 10 minutes gives hours of playback",
+      "Companion app for EQ customization"
+    ],
+    "faq": [
+      {
+        "q": "Does it work well for calls?",
+        "a": "Yes, it uses beamforming microphones that reduce background noise during calls."
+      },
+      {
+        "q": "Is it compatible with both Android and iPhone?",
+        "a": "Yes, it connects over standard Bluetooth and works with both platforms, though some features may be iOS- or Android-exclusive."
+      },
+      {
+        "q": "How long does the battery last with ANC on?",
+        "a": "With ANC on, expect somewhat less than the rated 30 hours — roughly 15-20% lower."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Nabila S.",
+        "rating": 5,
+        "body": "Noise cancellation blocks out most office chatter, sound is well balanced."
+      },
+      {
+        "author": "Oishee M.",
+        "rating": 4,
+        "body": "Great for calls, mic clarity is impressive."
+      }
+    ]
+  },
+  {
+    "sku": "HDP-002",
+    "name": "Sony WF-1000XM5",
+    "category": "Headphone",
+    "brand": "Sony",
+    "price": 14100,
+    "discount_pct": 15,
+    "stock": 1,
+    "rating": 3.9,
+    "image_url": "/images/002-headphone.jpg",
+    "specs": {
+      "form_factor": "in-ear",
+      "noise_cancellation": true,
+      "battery_hours": 8,
+      "bluetooth_version": "5.3",
+      "weight_g": 5
+    },
+    "description": "The Sony WF-1000XM5 is a in-ear pair of headphones with active noise cancellation, rated for about 8 hours of playback on a single charge.",
+    "features": [
+      "Active noise cancellation for focus in loud environments",
+      "Up to 8 hours of battery life per charge",
+      "Quick-charge support: 10 minutes gives hours of playback",
+      "Companion app for EQ customization"
+    ],
+    "faq": [
+      {
+        "q": "Does it work well for calls?",
+        "a": "Yes, it uses beamforming microphones that reduce background noise during calls."
+      },
+      {
+        "q": "Is it compatible with both Android and iPhone?",
+        "a": "Yes, it connects over standard Bluetooth and works with both platforms, though some features may be iOS- or Android-exclusive."
+      },
+      {
+        "q": "How long does the battery last with ANC on?",
+        "a": "With ANC on, expect somewhat less than the rated 8 hours — roughly 15-20% lower."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Oishee M.",
+        "rating": 4,
+        "body": "Great for calls, mic clarity is impressive."
+      },
+      {
+        "author": "Nabila S.",
+        "rating": 5,
+        "body": "Noise cancellation blocks out most office chatter, sound is well balanced."
+      },
+      {
+        "author": "Rashed A.",
+        "rating": 4,
+        "body": "Comfortable for long listening sessions, battery life matches the claims."
+      }
+    ]
+  },
+  {
+    "sku": "HDP-003",
+    "name": "Bose QuietComfort Ultra",
+    "category": "Headphone",
+    "brand": "Bose",
+    "price": 12900,
+    "discount_pct": 0,
+    "stock": 24,
+    "rating": 4.7,
+    "image_url": "/images/003-headphone.jpg",
+    "specs": {
+      "form_factor": "over-ear",
+      "noise_cancellation": true,
+      "battery_hours": 24,
+      "bluetooth_version": "5.3",
+      "weight_g": 250
+    },
+    "description": "The Bose QuietComfort Ultra is a over-ear pair of headphones with active noise cancellation, rated for about 24 hours of playback on a single charge.",
+    "features": [
+      "Active noise cancellation for focus in loud environments",
+      "Up to 24 hours of battery life per charge",
+      "Quick-charge support: 10 minutes gives hours of playback",
+      "Companion app for EQ customization"
+    ],
+    "faq": [
+      {
+        "q": "Does it work well for calls?",
+        "a": "Yes, it uses beamforming microphones that reduce background noise during calls."
+      },
+      {
+        "q": "Is it compatible with both Android and iPhone?",
+        "a": "Yes, it connects over standard Bluetooth and works with both platforms, though some features may be iOS- or Android-exclusive."
+      },
+      {
+        "q": "How long does the battery last with ANC on?",
+        "a": "With ANC on, expect somewhat less than the rated 24 hours — roughly 15-20% lower."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Nabila S.",
+        "rating": 5,
+        "body": "Noise cancellation blocks out most office chatter, sound is well balanced."
+      },
+      {
+        "author": "Rashed A.",
+        "rating": 4,
+        "body": "Comfortable for long listening sessions, battery life matches the claims."
+      }
+    ]
+  },
+  {
+    "sku": "HDP-004",
+    "name": "Bose QuietComfort Earbuds II",
+    "category": "Headphone",
+    "brand": "Bose",
+    "price": 25400,
+    "discount_pct": 10,
+    "stock": 52,
+    "rating": 4.7,
+    "image_url": "/images/004-headphone.jpg",
+    "specs": {
+      "form_factor": "in-ear",
+      "noise_cancellation": true,
+      "battery_hours": 6,
+      "bluetooth_version": "5.2",
+      "weight_g": 5
+    },
+    "description": "The Bose QuietComfort Earbuds II is a in-ear pair of headphones with active noise cancellation, rated for about 6 hours of playback on a single charge.",
+    "features": [
+      "Active noise cancellation for focus in loud environments",
+      "Up to 6 hours of battery life per charge",
+      "Quick-charge support: 10 minutes gives hours of playback",
+      "Companion app for EQ customization"
+    ],
+    "faq": [
+      {
+        "q": "Does it work well for calls?",
+        "a": "Yes, it uses beamforming microphones that reduce background noise during calls."
+      },
+      {
+        "q": "Is it compatible with both Android and iPhone?",
+        "a": "Yes, it connects over standard Bluetooth and works with both platforms, though some features may be iOS- or Android-exclusive."
+      },
+      {
+        "q": "How long does the battery last with ANC on?",
+        "a": "With ANC on, expect somewhat less than the rated 6 hours — roughly 15-20% lower."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Nabila S.",
+        "rating": 5,
+        "body": "Noise cancellation blocks out most office chatter, sound is well balanced."
+      },
+      {
+        "author": "Oishee M.",
+        "rating": 4,
+        "body": "Great for calls, mic clarity is impressive."
+      }
+    ]
+  },
+  {
+    "sku": "HDP-005",
+    "name": "Apple AirPods Pro 2",
+    "category": "Headphone",
+    "brand": "Apple",
+    "price": 28600,
+    "discount_pct": 10,
+    "stock": 17,
+    "rating": 4.7,
+    "image_url": "/images/005-headphone.jpg",
+    "specs": {
+      "form_factor": "in-ear",
+      "noise_cancellation": true,
+      "battery_hours": 6,
+      "bluetooth_version": "5.3",
+      "weight_g": 5
+    },
+    "description": "The Apple AirPods Pro 2 is a in-ear pair of headphones with active noise cancellation, rated for about 6 hours of playback on a single charge.",
+    "features": [
+      "Active noise cancellation for focus in loud environments",
+      "Up to 6 hours of battery life per charge",
+      "Quick-charge support: 10 minutes gives hours of playback",
+      "Companion app for EQ customization"
+    ],
+    "faq": [
+      {
+        "q": "Does it work well for calls?",
+        "a": "Yes, it uses beamforming microphones that reduce background noise during calls."
+      },
+      {
+        "q": "Is it compatible with both Android and iPhone?",
+        "a": "Yes, it connects over standard Bluetooth and works with both platforms, though some features may be iOS- or Android-exclusive."
+      },
+      {
+        "q": "How long does the battery last with ANC on?",
+        "a": "With ANC on, expect somewhat less than the rated 6 hours — roughly 15-20% lower."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Oishee M.",
+        "rating": 4,
+        "body": "Great for calls, mic clarity is impressive."
+      },
+      {
+        "author": "Rashed A.",
+        "rating": 4,
+        "body": "Comfortable for long listening sessions, battery life matches the claims."
+      },
+      {
+        "author": "Nabila S.",
+        "rating": 5,
+        "body": "Noise cancellation blocks out most office chatter, sound is well balanced."
+      }
+    ]
+  },
+  {
+    "sku": "HDP-006",
+    "name": "JBL Tune 760NC",
+    "category": "Headphone",
+    "brand": "JBL",
+    "price": 4300,
+    "discount_pct": 0,
+    "stock": 56,
+    "rating": 4.9,
+    "image_url": "/images/006-headphone.jpg",
+    "specs": {
+      "form_factor": "over-ear",
+      "noise_cancellation": true,
+      "battery_hours": 50,
+      "bluetooth_version": "5.2",
+      "weight_g": 250
+    },
+    "description": "The JBL Tune 760NC is a over-ear pair of headphones with active noise cancellation, rated for about 50 hours of playback on a single charge.",
+    "features": [
+      "Active noise cancellation for focus in loud environments",
+      "Up to 50 hours of battery life per charge",
+      "Quick-charge support: 10 minutes gives hours of playback",
+      "Companion app for EQ customization"
+    ],
+    "faq": [
+      {
+        "q": "Does it work well for calls?",
+        "a": "Yes, it uses beamforming microphones that reduce background noise during calls."
+      },
+      {
+        "q": "Is it compatible with both Android and iPhone?",
+        "a": "Yes, it connects over standard Bluetooth and works with both platforms, though some features may be iOS- or Android-exclusive."
+      },
+      {
+        "q": "How long does the battery last with ANC on?",
+        "a": "With ANC on, expect somewhat less than the rated 50 hours — roughly 15-20% lower."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Nabila S.",
+        "rating": 5,
+        "body": "Noise cancellation blocks out most office chatter, sound is well balanced."
+      },
+      {
+        "author": "Oishee M.",
+        "rating": 4,
+        "body": "Great for calls, mic clarity is impressive."
+      },
+      {
+        "author": "Rashed A.",
+        "rating": 4,
+        "body": "Comfortable for long listening sessions, battery life matches the claims."
+      }
+    ]
+  },
+  {
+    "sku": "HDP-007",
+    "name": "JBL Live Pro 2",
+    "category": "Headphone",
+    "brand": "JBL",
+    "price": 25200,
+    "discount_pct": 10,
+    "stock": 27,
+    "rating": 4.4,
+    "image_url": "/images/007-headphone.jpg",
+    "specs": {
+      "form_factor": "in-ear",
+      "noise_cancellation": true,
+      "battery_hours": 8,
+      "bluetooth_version": "5.2",
+      "weight_g": 5
+    },
+    "description": "The JBL Live Pro 2 is a in-ear pair of headphones with active noise cancellation, rated for about 8 hours of playback on a single charge.",
+    "features": [
+      "Active noise cancellation for focus in loud environments",
+      "Up to 8 hours of battery life per charge",
+      "Quick-charge support: 10 minutes gives hours of playback",
+      "Companion app for EQ customization"
+    ],
+    "faq": [
+      {
+        "q": "Does it work well for calls?",
+        "a": "Yes, it uses beamforming microphones that reduce background noise during calls."
+      },
+      {
+        "q": "Is it compatible with both Android and iPhone?",
+        "a": "Yes, it connects over standard Bluetooth and works with both platforms, though some features may be iOS- or Android-exclusive."
+      },
+      {
+        "q": "How long does the battery last with ANC on?",
+        "a": "With ANC on, expect somewhat less than the rated 8 hours — roughly 15-20% lower."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Oishee M.",
+        "rating": 4,
+        "body": "Great for calls, mic clarity is impressive."
+      },
+      {
+        "author": "Nabila S.",
+        "rating": 5,
+        "body": "Noise cancellation blocks out most office chatter, sound is well balanced."
+      },
+      {
+        "author": "Rashed A.",
+        "rating": 4,
+        "body": "Comfortable for long listening sessions, battery life matches the claims."
+      }
+    ]
+  },
+  {
+    "sku": "HDP-008",
+    "name": "Sennheiser Momentum 4",
+    "category": "Headphone",
+    "brand": "Sennheiser",
+    "price": 5400,
+    "discount_pct": 15,
+    "stock": 0,
+    "rating": 4.3,
+    "image_url": "/images/008-headphone.jpg",
+    "specs": {
+      "form_factor": "over-ear",
+      "noise_cancellation": true,
+      "battery_hours": 60,
+      "bluetooth_version": "5.2",
+      "weight_g": 250
+    },
+    "description": "The Sennheiser Momentum 4 is a over-ear pair of headphones with active noise cancellation, rated for about 60 hours of playback on a single charge.",
+    "features": [
+      "Active noise cancellation for focus in loud environments",
+      "Up to 60 hours of battery life per charge",
+      "Quick-charge support: 10 minutes gives hours of playback",
+      "Companion app for EQ customization"
+    ],
+    "faq": [
+      {
+        "q": "Does it work well for calls?",
+        "a": "Yes, it uses beamforming microphones that reduce background noise during calls."
+      },
+      {
+        "q": "Is it compatible with both Android and iPhone?",
+        "a": "Yes, it connects over standard Bluetooth and works with both platforms, though some features may be iOS- or Android-exclusive."
+      },
+      {
+        "q": "How long does the battery last with ANC on?",
+        "a": "With ANC on, expect somewhat less than the rated 60 hours — roughly 15-20% lower."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Rashed A.",
+        "rating": 4,
+        "body": "Comfortable for long listening sessions, battery life matches the claims."
+      },
+      {
+        "author": "Nabila S.",
+        "rating": 5,
+        "body": "Noise cancellation blocks out most office chatter, sound is well balanced."
+      },
+      {
+        "author": "Oishee M.",
+        "rating": 4,
+        "body": "Great for calls, mic clarity is impressive."
+      }
+    ]
+  },
+  {
+    "sku": "HDP-009",
+    "name": "Anker Soundcore Space Q45",
+    "category": "Headphone",
+    "brand": "Anker Soundcore",
+    "price": 43300,
+    "discount_pct": 10,
+    "stock": 42,
+    "rating": 4.7,
+    "image_url": "/images/009-headphone.jpg",
+    "specs": {
+      "form_factor": "over-ear",
+      "noise_cancellation": true,
+      "battery_hours": 50,
+      "bluetooth_version": "5.3",
+      "weight_g": 250
+    },
+    "description": "The Anker Soundcore Space Q45 is a over-ear pair of headphones with active noise cancellation, rated for about 50 hours of playback on a single charge.",
+    "features": [
+      "Active noise cancellation for focus in loud environments",
+      "Up to 50 hours of battery life per charge",
+      "Quick-charge support: 10 minutes gives hours of playback",
+      "Companion app for EQ customization"
+    ],
+    "faq": [
+      {
+        "q": "Does it work well for calls?",
+        "a": "Yes, it uses beamforming microphones that reduce background noise during calls."
+      },
+      {
+        "q": "Is it compatible with both Android and iPhone?",
+        "a": "Yes, it connects over standard Bluetooth and works with both platforms, though some features may be iOS- or Android-exclusive."
+      },
+      {
+        "q": "How long does the battery last with ANC on?",
+        "a": "With ANC on, expect somewhat less than the rated 50 hours — roughly 15-20% lower."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Oishee M.",
+        "rating": 4,
+        "body": "Great for calls, mic clarity is impressive."
+      },
+      {
+        "author": "Rashed A.",
+        "rating": 4,
+        "body": "Comfortable for long listening sessions, battery life matches the claims."
+      },
+      {
+        "author": "Nabila S.",
+        "rating": 5,
+        "body": "Noise cancellation blocks out most office chatter, sound is well balanced."
+      }
+    ]
+  },
+  {
+    "sku": "HDP-010",
+    "name": "Xiaomi Redmi Buds 5 Pro",
+    "category": "Headphone",
+    "brand": "Xiaomi",
+    "price": 28900,
+    "discount_pct": 10,
+    "stock": 35,
+    "rating": 3.9,
+    "image_url": "/images/010-headphone.jpg",
+    "specs": {
+      "form_factor": "in-ear",
+      "noise_cancellation": true,
+      "battery_hours": 9,
+      "bluetooth_version": "5.3",
+      "weight_g": 5
+    },
+    "description": "The Xiaomi Redmi Buds 5 Pro is a in-ear pair of headphones with active noise cancellation, rated for about 9 hours of playback on a single charge.",
+    "features": [
+      "Active noise cancellation for focus in loud environments",
+      "Up to 9 hours of battery life per charge",
+      "Quick-charge support: 10 minutes gives hours of playback",
+      "Companion app for EQ customization"
+    ],
+    "faq": [
+      {
+        "q": "Does it work well for calls?",
+        "a": "Yes, it uses beamforming microphones that reduce background noise during calls."
+      },
+      {
+        "q": "Is it compatible with both Android and iPhone?",
+        "a": "Yes, it connects over standard Bluetooth and works with both platforms, though some features may be iOS- or Android-exclusive."
+      },
+      {
+        "q": "How long does the battery last with ANC on?",
+        "a": "With ANC on, expect somewhat less than the rated 9 hours — roughly 15-20% lower."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Oishee M.",
+        "rating": 4,
+        "body": "Great for calls, mic clarity is impressive."
+      },
+      {
+        "author": "Nabila S.",
+        "rating": 5,
+        "body": "Noise cancellation blocks out most office chatter, sound is well balanced."
+      },
+      {
+        "author": "Rashed A.",
+        "rating": 4,
+        "body": "Comfortable for long listening sessions, battery life matches the claims."
+      }
+    ]
+  },
+  {
+    "sku": "WCH-001",
+    "name": "Apple Watch Series 9",
+    "category": "Smartwatch",
+    "brand": "Apple",
+    "price": 56700,
+    "discount_pct": 0,
+    "stock": 19,
+    "rating": 3.9,
+    "image_url": "/images/001-watch.jpg",
+    "specs": {
+      "battery_life_days": 18,
+      "gps": "GPS",
+      "heart_rate_monitor": true,
+      "water_resistance": "10 ATM",
+      "display": "Transflective MIP"
+    },
+    "description": "The Apple Watch Series 9 tracks heart rate, sleep and workouts with 18 days of typical battery life and built-in GPS for standalone run tracking.",
+    "features": [
+      "Up to 18 days of battery life per charge",
+      "Continuous heart rate and sleep tracking",
+      "Built-in GPS for outdoor runs",
+      "Water resistant for swimming and showering"
+    ],
+    "faq": [
+      {
+        "q": "Can I track runs without my phone?",
+        "a": "Yes, it has built-in GPS so you can leave your phone at home."
+      },
+      {
+        "q": "Is it good for swimming?",
+        "a": "Yes, its water resistance rating covers swimming laps, though not scuba diving."
+      },
+      {
+        "q": "Does it work with both Android and iPhone?",
+        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Delwar K.",
+        "rating": 4,
+        "body": "Sleep tracking is surprisingly detailed. Comfortable enough to wear overnight."
+      },
+      {
+        "author": "Farzana I.",
+        "rating": 3,
+        "body": "Good features but the app could be more intuitive."
+      },
+      {
+        "author": "Zarin H.",
+        "rating": 5,
+        "body": "GPS tracking is accurate for outdoor runs, battery lasts most of the week."
+      }
+    ]
+  },
+  {
+    "sku": "WCH-002",
+    "name": "Samsung Galaxy Watch6",
+    "category": "Smartwatch",
+    "brand": "Samsung",
+    "price": 70500,
+    "discount_pct": 12,
+    "stock": 10,
+    "rating": 4.4,
+    "image_url": "/images/002-watch.jpg",
+    "specs": {
+      "battery_life_days": 40,
+      "gps": "GPS",
+      "heart_rate_monitor": true,
+      "water_resistance": "10 ATM",
+      "display": "Transflective MIP"
+    },
+    "description": "The Samsung Galaxy Watch6 tracks heart rate, sleep and workouts with 40 days of typical battery life and built-in GPS for standalone run tracking.",
+    "features": [
+      "Up to 40 days of battery life per charge",
+      "Continuous heart rate and sleep tracking",
+      "Built-in GPS for outdoor runs",
+      "Water resistant for swimming and showering"
+    ],
+    "faq": [
+      {
+        "q": "Can I track runs without my phone?",
+        "a": "Yes, it has built-in GPS so you can leave your phone at home."
+      },
+      {
+        "q": "Is it good for swimming?",
+        "a": "Yes, its water resistance rating covers swimming laps, though not scuba diving."
+      },
+      {
+        "q": "Does it work with both Android and iPhone?",
+        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Zarin H.",
+        "rating": 5,
+        "body": "GPS tracking is accurate for outdoor runs, battery lasts most of the week."
+      },
+      {
+        "author": "Delwar K.",
+        "rating": 4,
+        "body": "Sleep tracking is surprisingly detailed. Comfortable enough to wear overnight."
+      }
+    ]
+  },
+  {
+    "sku": "WCH-003",
+    "name": "Garmin Forerunner 265",
+    "category": "Smartwatch",
+    "brand": "Garmin",
+    "price": 32900,
+    "discount_pct": 0,
+    "stock": 9,
+    "rating": 3.6,
+    "image_url": "/images/003-watch.jpg",
+    "specs": {
+      "battery_life_days": 20,
+      "gps": "GPS",
+      "heart_rate_monitor": true,
+      "water_resistance": "5 ATM",
+      "display": "Transflective MIP"
+    },
+    "description": "The Garmin Forerunner 265 tracks heart rate, sleep and workouts with 20 days of typical battery life and built-in GPS for standalone run tracking.",
+    "features": [
+      "Up to 20 days of battery life per charge",
+      "Continuous heart rate and sleep tracking",
+      "Built-in GPS for outdoor runs",
+      "Water resistant for swimming and showering"
+    ],
+    "faq": [
+      {
+        "q": "Can I track runs without my phone?",
+        "a": "Yes, it has built-in GPS so you can leave your phone at home."
+      },
+      {
+        "q": "Is it good for swimming?",
+        "a": "Yes, its water resistance rating covers swimming laps, though not scuba diving."
+      },
+      {
+        "q": "Does it work with both Android and iPhone?",
+        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Delwar K.",
+        "rating": 4,
+        "body": "Sleep tracking is surprisingly detailed. Comfortable enough to wear overnight."
+      },
+      {
+        "author": "Farzana I.",
+        "rating": 3,
+        "body": "Good features but the app could be more intuitive."
+      }
+    ]
+  },
+  {
+    "sku": "WCH-004",
+    "name": "Garmin Fenix 7",
+    "category": "Smartwatch",
+    "brand": "Garmin",
+    "price": 86000,
+    "discount_pct": 0,
+    "stock": 45,
+    "rating": 4.4,
+    "image_url": "/images/004-watch.jpg",
+    "specs": {
+      "battery_life_days": 18,
+      "gps": "GPS + multi-band",
+      "heart_rate_monitor": true,
+      "water_resistance": "10 ATM",
+      "display": "Transflective MIP"
+    },
+    "description": "The Garmin Fenix 7 tracks heart rate, sleep and workouts with 18 days of typical battery life and built-in GPS for standalone run tracking.",
+    "features": [
+      "Up to 18 days of battery life per charge",
+      "Continuous heart rate and sleep tracking",
+      "Built-in GPS for outdoor runs",
+      "Water resistant for swimming and showering"
+    ],
+    "faq": [
+      {
+        "q": "Can I track runs without my phone?",
+        "a": "Yes, it has built-in GPS so you can leave your phone at home."
+      },
+      {
+        "q": "Is it good for swimming?",
+        "a": "Yes, its water resistance rating covers swimming laps, though not scuba diving."
+      },
+      {
+        "q": "Does it work with both Android and iPhone?",
+        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Zarin H.",
+        "rating": 5,
+        "body": "GPS tracking is accurate for outdoor runs, battery lasts most of the week."
+      },
+      {
+        "author": "Farzana I.",
+        "rating": 3,
+        "body": "Good features but the app could be more intuitive."
+      }
+    ]
+  },
+  {
+    "sku": "WCH-005",
+    "name": "Amazfit GTR 4",
+    "category": "Smartwatch",
+    "brand": "Amazfit",
+    "price": 17500,
+    "discount_pct": 12,
+    "stock": 14,
+    "rating": 3.8,
+    "image_url": "/images/005-watch.jpg",
+    "specs": {
+      "battery_life_days": 14,
+      "gps": "GPS",
+      "heart_rate_monitor": true,
+      "water_resistance": "50m",
+      "display": "Transflective MIP"
+    },
+    "description": "The Amazfit GTR 4 tracks heart rate, sleep and workouts with 14 days of typical battery life and built-in GPS for standalone run tracking.",
+    "features": [
+      "Up to 14 days of battery life per charge",
+      "Continuous heart rate and sleep tracking",
+      "Built-in GPS for outdoor runs",
+      "Water resistant for swimming and showering"
+    ],
+    "faq": [
+      {
+        "q": "Can I track runs without my phone?",
+        "a": "Yes, it has built-in GPS so you can leave your phone at home."
+      },
+      {
+        "q": "Is it good for swimming?",
+        "a": "Yes, its water resistance rating covers swimming laps, though not scuba diving."
+      },
+      {
+        "q": "Does it work with both Android and iPhone?",
+        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Farzana I.",
+        "rating": 3,
+        "body": "Good features but the app could be more intuitive."
+      },
+      {
+        "author": "Zarin H.",
+        "rating": 5,
+        "body": "GPS tracking is accurate for outdoor runs, battery lasts most of the week."
+      }
+    ]
+  },
+  {
+    "sku": "WCH-006",
+    "name": "Xiaomi Redmi Watch 4",
+    "category": "Smartwatch",
+    "brand": "Xiaomi",
+    "price": 19400,
+    "discount_pct": 12,
+    "stock": 8,
+    "rating": 4.6,
+    "image_url": "/images/006-watch.jpg",
+    "specs": {
+      "battery_life_days": 20,
+      "gps": "GPS",
+      "heart_rate_monitor": true,
+      "water_resistance": "50m",
+      "display": "Transflective MIP"
+    },
+    "description": "The Xiaomi Redmi Watch 4 tracks heart rate, sleep and workouts with 20 days of typical battery life and connects to your phone for GPS-based tracking.",
+    "features": [
+      "Up to 20 days of battery life per charge",
+      "Continuous heart rate and sleep tracking",
+      "Connected GPS via phone for outdoor runs",
+      "Water resistant for swimming and showering"
+    ],
+    "faq": [
+      {
+        "q": "Can I track runs without my phone?",
+        "a": "No, it relies on your phone's GPS, so bring it along for accurate route tracking."
+      },
+      {
+        "q": "Is it good for swimming?",
+        "a": "Yes, its water resistance rating covers swimming laps, though not scuba diving."
+      },
+      {
+        "q": "Does it work with both Android and iPhone?",
+        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Farzana I.",
+        "rating": 3,
+        "body": "Good features but the app could be more intuitive."
+      },
+      {
+        "author": "Delwar K.",
+        "rating": 4,
+        "body": "Sleep tracking is surprisingly detailed. Comfortable enough to wear overnight."
+      },
+      {
+        "author": "Zarin H.",
+        "rating": 5,
+        "body": "GPS tracking is accurate for outdoor runs, battery lasts most of the week."
+      }
+    ]
+  },
+  {
+    "sku": "WCH-007",
+    "name": "Fitbit Charge 6",
+    "category": "Smartwatch",
+    "brand": "Fitbit",
+    "price": 24400,
+    "discount_pct": 12,
+    "stock": 28,
+    "rating": 3.9,
+    "image_url": "/images/007-watch.jpg",
+    "specs": {
+      "battery_life_days": 7,
+      "gps": "GPS",
+      "heart_rate_monitor": true,
+      "water_resistance": "5 ATM",
+      "display": "Transflective MIP"
+    },
+    "description": "The Fitbit Charge 6 tracks heart rate, sleep and workouts with 7 days of typical battery life and connects to your phone for GPS-based tracking.",
+    "features": [
+      "Up to 7 days of battery life per charge",
+      "Continuous heart rate and sleep tracking",
+      "Connected GPS via phone for outdoor runs",
+      "Water resistant for swimming and showering"
+    ],
+    "faq": [
+      {
+        "q": "Can I track runs without my phone?",
+        "a": "No, it relies on your phone's GPS, so bring it along for accurate route tracking."
+      },
+      {
+        "q": "Is it good for swimming?",
+        "a": "Yes, its water resistance rating covers swimming laps, though not scuba diving."
+      },
+      {
+        "q": "Does it work with both Android and iPhone?",
+        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Farzana I.",
+        "rating": 3,
+        "body": "Good features but the app could be more intuitive."
+      },
+      {
+        "author": "Zarin H.",
+        "rating": 5,
+        "body": "GPS tracking is accurate for outdoor runs, battery lasts most of the week."
+      },
+      {
+        "author": "Delwar K.",
+        "rating": 4,
+        "body": "Sleep tracking is surprisingly detailed. Comfortable enough to wear overnight."
+      }
+    ]
+  },
+  {
+    "sku": "WCH-008",
+    "name": "Noise ColorFit Pro 5",
+    "category": "Smartwatch",
+    "brand": "Noise",
+    "price": 61200,
+    "discount_pct": 0,
+    "stock": 45,
+    "rating": 3.9,
+    "image_url": "/images/008-watch.jpg",
+    "specs": {
+      "battery_life_days": 7,
+      "gps": "None",
+      "heart_rate_monitor": true,
+      "water_resistance": "10 ATM",
+      "display": "Transflective MIP"
+    },
+    "description": "The Noise ColorFit Pro 5 tracks heart rate, sleep and workouts with 7 days of typical battery life and connects to your phone for GPS-based tracking.",
+    "features": [
+      "Up to 7 days of battery life per charge",
+      "Continuous heart rate and sleep tracking",
+      "Connected GPS via phone for outdoor runs",
+      "Water resistant for swimming and showering"
+    ],
+    "faq": [
+      {
+        "q": "Can I track runs without my phone?",
+        "a": "No, it relies on your phone's GPS, so bring it along for accurate route tracking."
+      },
+      {
+        "q": "Is it good for swimming?",
+        "a": "Yes, its water resistance rating covers swimming laps, though not scuba diving."
+      },
+      {
+        "q": "Does it work with both Android and iPhone?",
+        "a": "Check compatibility before buying — some brands (like Apple Watch) are locked to one ecosystem, others work with both."
+      }
+    ],
+    "warranty": "One year manufacturer warranty covering hardware defects.",
+    "reviews": [
+      {
+        "author": "Farzana I.",
+        "rating": 3,
+        "body": "Good features but the app could be more intuitive."
+      },
+      {
+        "author": "Zarin H.",
+        "rating": 5,
+        "body": "GPS tracking is accurate for outdoor runs, battery lasts most of the week."
+      },
+      {
+        "author": "Delwar K.",
+        "rating": 4,
+        "body": "Sleep tracking is surprisingly detailed. Comfortable enough to wear overnight."
+      }
+    ]
+  }
+]
